@@ -1,5 +1,12 @@
 # DataBase 명세서
 
+
+
+## ERD 다이어 그램
+
+![image](https://user-images.githubusercontent.com/5876149/97155658-0aa66e00-17b9-11eb-9653-785155b74849.png)
+
+
 ## 필요한 데이터베이스 Tables
 ```jsonld=
 USER
@@ -53,10 +60,6 @@ EVENT
     - log (string)
     - created_at (date)
 ```
-## ERD 다이어 그램
-
-![](https://files.slack.com/files-pri/T019JFET9H7-F01DAKU9342/image.png)
-
 
 ## Schema SQL
 
