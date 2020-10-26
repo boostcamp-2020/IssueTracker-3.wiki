@@ -3,11 +3,11 @@
 * S026_송민관
 
 ### 회의 시간
-* 2020.10.26 15:30 ~ 18:30 
+* 2020.10.26(월) 15:30 ~ 18:30 
 
 ***
 
-## 🧬요구사항 분석 (iOS)
+## ⚒ 요구사항 분석 (iOS)
 
 - 로그인 화면
     - GitHub OAuth 인증 (keychain)
@@ -27,8 +27,8 @@
     - modal → 편집 등
     - 선택 사항들 추가 - edit기호 / 이모지 등
     - ❓ Edit ⇒ 수정 화면
-- 글 작성 화면 (← 새 이슈 / 수정 화면)
-    - ❓ 마크다운 - 조사하기
+- 글 작성 화면 (← 새 이슈 + 수정 화면 재사용)
+    - ❓ 마크다운 text field - 조사하기
     - UIMenuController ⇒ Cut, Copy, Insert Photo (미리보기+ 로딩바)
         - [참고](https://zeddios.tistory.com/607)
 - 필터 화면
@@ -36,33 +36,29 @@
 - 레이블 화면
 - 마일스톤 화면
 - 네트워크
-    - 현업의 process!
+    - Alamofire
 
-## 🌅View
-
+## 🌅 View
 - Xib + Storyboard + 코드
 - Xib : 재사용 단위로 최대한
 - Storyboard : 고정적인 것들, 정적인 것들
 - Code : 동적인 것들
 
 ## 📌 고민 지점
-
-- Network - alamofire VS 직접 만들기
-    - 
+- Network - alamofire VS 직접 Network Layer 만들기
     - alamofire : (시간이 된다면) 필요한 것만 사용하도록 라이브러리 수정
-- Design Pattern - ?
-    - 일단은 MVC로 만들고 / 유지보수 가능하게, 객체 의존성 줄이고 / 필요한 '이유'들이 생기면 회의로 → 구조 변경
+
+- Design Pattern
+    - 일단은 MVC로 만들기 (유지보수 가능하게, 객체 의존성 줄이고 / 필요한 '이유'들이 생기면 회의 후 구조 변경)
     - 기준
-        - Test
+        - Test 용이 하게
+        - 유지 보수 수월하게
     - MVC (+ 추가) // VIP
     - ~~MVVM(테스트 어려움) / MVP / VIPER (복잡성 증가)~~
 
-- [x]  코드 컨밴션
-- [ ]  ISSUE 정리
+## 🚗 개발기간
 
-## 🚗개발기간
-
-- 1주 - 4일
+#### 1주 (4일)
     - 로그인, 회원가입 UI
       - Pair Programming으로 진행
     - keyChain(Github, Apple OAuth)
@@ -78,7 +74,7 @@
       - 각자 개발 부분에 대해서
     - 리팩토링
 
-- 2주 - 4일
+#### 2주 (4일) - (3주차 월요일 구체 계획 작성)
     - 이슈 목록 UI
       - Pair Programming으로 진행
     - 이슈 목록
@@ -87,7 +83,8 @@
     - 필터
     - Unit Test
     - 리팩토링
-- 3주 - 4일
+
+#### 3주 (4일) - (3주차 월요일 구체 계획 작성)
     - 레이블, 마일스톤 UI
       - Pair Programming으로 진행
     - 레이블, 마일스톤 화면
