@@ -29,8 +29,10 @@
 
 ### FE & BE
 [WEB 계획서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B3%84%ED%9A%8D%EC%84%9C)
+
 [WEB API 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 ### iOS
+[iOS 계획서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B3%84%ED%9A%8D%EC%84%9C)
 
 ### DataBase
 [DataBase 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
