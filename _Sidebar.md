@@ -25,7 +25,8 @@
 </details>
 
 ### 🤙이것만은 지켜요🤝
-Ground Rules
+Ground Rules  
+Commit Convention
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
