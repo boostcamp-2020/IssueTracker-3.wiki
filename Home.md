@@ -24,10 +24,10 @@ FULL STACK WEB 3
 데일리 스크럼을 통해서 <b>현재 상태를 서로 공유하고 보완할 방법</b>을 찾습니다.  
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
-|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [27]() | [28]() | [29]() | [30]() | [31]() |
+|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [27]() | [28]() | [29]() | [30]() | [31]() |
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
-
+ 
 
 ## 📅 회의록 목록
 온라인 진행 특성상 작업중 의견 취합이 필요한 경우 회의를 진행합니다.<br>
@@ -35,7 +35,7 @@ FULL STACK WEB 3
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
-|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Group3-%EA%B3%84%ED%9A%8D%EC%84%9C) | [27](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2020-10-27) | [28](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2020-10-28) | [29](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2020-10-29) | [30](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2020-10-30) | [31]() |
+|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [27]() | [28]() | [29]() | [30]() | [31]() |
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
 
