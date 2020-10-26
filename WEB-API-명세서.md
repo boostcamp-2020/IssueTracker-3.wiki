@@ -1,22 +1,12 @@
 
 # API 명세서
 
-1. [Authcation]
- 1-1. [Login]
- 1-2. [Logout]
-2. [Milestone]
- 2-1.  [Get]
- 2-2.  [Post]
- 2-3.  [Patch]
- 2-4.  [Delete]
-3. [Label]
- 3-1.  [Get]
- 3-2.  [Post]
- 3-3.  [Patch]
- 3-4.  [Delete]
-4. [Issue]
-5. [Event]
-6. [Comment]
+1. [Authcation](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authcation)
+2. [Milestone](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#2-milestone)
+3. [Label](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#3-label)
+4. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#4-issue)
+5. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-event)
+6. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-comment)
 
 ## 1. Authcation
 
