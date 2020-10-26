@@ -1,0 +1,80 @@
+### 참석자
+* S018_박재현
+* S026_송민관
+
+### 시간
+* 2020.10.26 15:30 ~ 18:30 
+
+***
+
+## 🧬요구사항 분석 (iOS)
+
+- 로그인 화면
+    - GitHub OAuth인증(keychain)
+    - APPLE OAuth인증(keychain)
+    - 나머지는 나중에 (로그인 / 회원가입)
+- 이슈 목록 화면
+    - 이슈 목록
+        - Collection View
+        - ❓ delete 가능한 지
+    - 새 이슈(3)
+    - 필터(4)
+    - Edit(5)
+        - ❓ 네비게이션 push
+    - tap bar(6)
+- 이슈 상세 화면
+    - Comments 표시
+    - modal → 편집 등
+    - 선택 사항들 추가 - 점점점 / 이모지 등
+    - ❓ Edit ⇒ 수정 화면
+- 글 작성 화면 (← 새 이슈 / 수정 화면)
+    - ❓ 마크다운 - 찾아보고 결정
+    - UIMenuController ⇒ Cut, Copy, Insert Photo (미리보기+ 로딩바)
+        - [참고](https://zeddios.tistory.com/607)
+- 필터 화면
+    - 📌 pagination
+- 레이블 화면
+- 마일스톤 화면
+- 네트워크
+    - 현업의 process!
+
+## 🌅View
+
+- Xib + Storyboard + 코드
+- Xib : 재사용 단위로 최대한
+- Storyboard : 고정적인 것들, 정적인 것들
+- Code : 동적인 것들
+
+## 📌 고민 지점
+
+- Network - alamofire VS 직접 만들기
+    - 
+    - alamofire : (시간이 된다면) 필요한 것만 사용하도록 라이브러리 수정
+- Design Pattern - ?
+    - 일단은 MVC로 만들고 / 유지보수 가능하게, 객체 의존성 줄이고 / 필요한 '이유'들이 생기면 회의로 → 구조 변경
+    - 기준
+        - Test
+    - MVC (+ 추가) // VIP
+    - ~~MVVM(테스트 어려움) / MVP / VIPER (복잡성 증가)~~
+
+- [x]  코드 컨밴션
+- [ ]  ISSUE 정리
+
+## 🚗개발기간
+
+- 1주 - 4일
+    - 로그인 (SignUp, SignIn) + keyChain(OAuth)
+    - 네트워크 (layer or alamofire)
+    - Unit Test
+    - 리팩토링
+- 2주 - 4일
+    - 이슈 목록
+    - 상세 화면
+    - 글 작성 & 수정 화면
+    - 필터
+    - Unit Test
+    - 리팩토링
+- 3주 - 4일
+    - 레이블, 마일스톤 화면
+    - Unit Test
+    - 리팩토링
