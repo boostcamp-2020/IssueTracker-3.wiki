@@ -8,7 +8,6 @@
 ***
 
 ## ⚒ 요구사항 분석 (iOS)
-
 - 로그인 화면
     - GitHub OAuth 인증 (keychain)
     - APPLE OAuth 인증 (keychain)
