@@ -63,11 +63,24 @@
 ## 🚗개발기간
 
 - 1주 - 4일
-    - 로그인 (SignUp, SignIn) + keyChain(OAuth)
-    - 네트워크 (layer or alamofire)
+    - 로그인, 회원가입 UI
+      - Pair Programming으로 진행
+    - keyChain(Github, Apple OAuth)
+      - Pair Programming으로 진행
+    - 로그인 (SignIn)
+      - 아이디 로직: S018_박재현
+      - 패스워드 로직: S026_송민관
+    - 회원가입 (SignUp)
+      - 추후
+    - 네트워크 (alamofire)
+      - Pair Programming으로 진행
     - Unit Test
+      - 각자 개발 부분에 대해서
     - 리팩토링
+
 - 2주 - 4일
+    - 이슈 목록 UI
+      - Pair Programming으로 진행
     - 이슈 목록
     - 상세 화면
     - 글 작성 & 수정 화면
@@ -75,6 +88,8 @@
     - Unit Test
     - 리팩토링
 - 3주 - 4일
+    - 레이블, 마일스톤 UI
+      - Pair Programming으로 진행
     - 레이블, 마일스톤 화면
     - Unit Test
     - 리팩토링
