@@ -12,65 +12,6 @@
     - 이슈 리스트 ( 게시판 처럼 )
     - 마일스톤 갯수, 레이블 갯수
 
-```json=
-# 이슈 리스트 JSON
-[{
-    user : {
-     login : "[로그인 id]",
-     avatar_url : "[유저 사진]"
-    },
-    id:"[게시글 고유 번호]",
-    number:"[게시글 번호]",
-    body_url:"[게시글 URL]",
-    events_url:"[게시글 log를 가져오는 API ]",
-    comments_url:"[게시글 comments를 가져오는 API 주소]",
-    title:"[게시글 제목]",
-    auther:"[게시글 작성자]",
-    assignees:"[assignee설정된 user 객체 배열]",
-    state:"[open/close]",
-    comments:"[댓글 개수만]",
-    mailstone:"[마일스톤에서 선택]",
-    label:"[설정된 label에서 선택]",
-    creat_At:"[생성날짜]",
-    updated_at:"[수정날짜]",
-    closed_At:"[닫힌날짜]"
-}]
-```
-
-```json=
-# 라벨 리스트
-[{
-    {
-        id:"[라벨 id]",
-        name:"[라벨 이름]",
-        color_code:"#000000"
-    },
-    {
-        id:"[라벨 id]",
-        name:"[라벨 이름]",
-        color_code:"#000000"
-    }
-    ...
-}]
-```
-
-```json=
-# 마일스톤 리스트
-[{
-    {
-        id:"[마일스톤 id]",
-        name:"[마일스톤 이름]",
-        color_code:"#000000"
-    },
-    {
-        id:"[마일스톤 id]",
-        name:"[마일스톤 이름]",
-        color_code:"#000000"
-    }
-    ...
-}]
-```
-
 - 이슈 필터 
     - 이슈 검색
 - 이슈 생성
@@ -138,12 +79,13 @@ EVENT
     - log (string)
     - created_at (date)
 ```
-### FE & BE 요구사항
+### FE & BE
 [WEB 계획서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B3%84%ED%9A%8D%EC%84%9C)
+[WEB API 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+### iOS
 
-### iOS 요구사항
-
-
+### DataBase
+[DataBase 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 공통 요구 사항 📋
 
