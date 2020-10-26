@@ -1,14 +1,14 @@
 
 # API 명세서
 
-1. [Authcation](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authcation)
+1. [Authentification](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authcation)
 2. [Milestone](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#2-milestone)
 3. [Label](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#3-label)
 4. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#4-issue)
 5. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-event)
 6. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-comment)
 
-## 1. Authcation
+## 1. Authentification
 
 
 ### 1-1. Login
@@ -20,7 +20,7 @@
 **Request**
 ```json=
 {
-    user_id:"[입력한 유저 아이디]",
+    userID:"[입력한 유저 아이디]",
     password:"[입력한 유저 비밀번호]"
     
 }
@@ -97,8 +97,8 @@ Json Web Token 으로 보내줍니다.
             id:"[id]",
             name:"[milestone name]",
             description:"[description]",
-            due_on:"[date]",
-            created_at:"[date]"
+            dueOn:"[date]",
+            createdAt:"[date]"
         }
         ...
     ]
@@ -126,7 +126,7 @@ Json Web Token 으로 보내줍니다.
 {
     name:"[milestone name]",
     description:"[milestone description]",
-    due_on:"[date]"
+    dueOn:"[date]"
 }
 ```
 마일스톤을 새로 추가합니다.
@@ -158,7 +158,7 @@ Json Web Token 으로 보내줍니다.
 {
     name:"[milestone name]",
     description:"[milestone description]",
-    due_on:"[date]",
+    dueOn:"[date]",
 }
 ```
 마일스톤을 변경합니다.
@@ -253,7 +253,7 @@ labellist를 json 으로 보내줍니다.
     name : "[label name]",
     description : "[label description]",
     color : "[label color #000000]",
-    created_at : "[date]",
+    createdAt : "[date]",
 }
 ```
 **Response**
@@ -335,8 +335,8 @@ HTTP status code를 보내줍니다.
 ### 4-1. GET
 | Method | URL        |           descripe            |
 |:------:| ---------- |:-----------------------------:|
-|  GET   | /Issue     |    Issue 전부 불러옵니다.     |
-|  GET   | /Issue/:id | 해당 id의 Issue를 불러옵니다. |
+|  GET   | /issue     |    Issue 전부 불러옵니다.     |
+|  GET   | /issue/:id | 해당 id의 Issue를 불러옵니다. |
 
 
 **Response**
@@ -393,7 +393,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 
 | Method | URL    |        descripe        |
 |:------:| ------ |:----------------------:|
-|  POST   | /Issue | Issue 를 추가합니다. |
+|  POST   | /issue | Issue 를 추가합니다. |
 
 
 **Request**
@@ -452,7 +452,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 ### 4-3.PATCH
 | Method | URL    |        descripe        |
 |:------:| ------ |:----------------------:|
-|  PATCH   | /Issue | Issue 를 수정합니다. |
+|  PATCH   | /issue | Issue 를 수정합니다. |
 
 
 **Request**
@@ -511,8 +511,8 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 ### 4-4. StateChange
 | Method | URL    |        descripe        |
 |:------:| ------ |:----------------------:|
-|  GET   | /Issue/open | Issue 를 오픈합니다. |
-|  GET   | /Issue/close | Issue 를 닫습니다. |
+|  GET   | /issue/open | issue 를 오픈합니다. |
+|  GET   | /issue/close | issue 를 닫습니다. |
 
 **Response**
 ```json=
@@ -546,7 +546,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
             id : "[id]",
             actor : "[user name]",
             log : "[log string]",
-            created_at : "[date]"
+            createdAt : "[date]"
         },
         ...
     ]
@@ -585,7 +585,7 @@ eventlist를 json 으로 보내줍니다.
             userID : "[user_id]",
             userName : "[user_name]",
             body : "[comment_content]",
-            created_at: "[date]"
+            createdAt: "[date]"
         }
         ...
     ]
@@ -594,8 +594,8 @@ eventlist를 json 으로 보내줍니다.
 
 | Code |    Description     |
 |:----:|:------------------:|
-| 200  | 코멘트 가져오기 성공 |
-| 400  | 코멘트 가져오기 실패 |
+| 200  | comment SELECT 성공 |
+| 400  | comment SELECT 실패 |
 | 401  |     권한 없음      |
 
 ### 6-2. POST
@@ -612,7 +612,7 @@ eventlist를 json 으로 보내줍니다.
     userID : "[userID]",
     userName : "[userName]",
     body : "[commentContent]",
-    created_at : "[date]"
+    createdAt : "[date]"
 }
 ```
 **Response**
@@ -641,60 +641,39 @@ eventlist를 json 으로 보내줍니다.
     userID : "[userID]",
     userName : "[userName]",
     body : "[commentContent]",
-    created_at : "[date]"
+    createdAt : "[date]"
 }
 ```
 **Response**
 ```json=
 {
-    milestones:[
-        {
-            id:"0",
-            name:"milestone1",
-            description:"description",
-            due_on:2020-12-18,
-            created_at:2020-10-26
-        }
-        ...
-    ]
+    state : "[HTTP STATUS CODE]"
 }
 ```
 
 | Code |    Description     |
 |:----:|:------------------:|
-| 200  | 목록 가져오기 성공 |
-| 400  | 목록 가져오기 실패 |
+| 200  | comment UPDATE 성공 |
+| 400  | comment UPDATE 실패 |
 | 401  |     권한 없음      |
 
 ### 6-4. DELETE
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  DELETE  | /milestone | 마일스톤 전체 목록을 가지고 옵니다. |
-
-
-마일스톤 전체 목록을 가지고 옵니다.
+|  DELETE  | /comment/:commentid | comment를 삭제합니다. |
 
 **Response**
 ```json=
 {
-    milestones:[
-        {
-            id:"0",
-            name:"milestone1",
-            description:"description",
-            due_on:2020-12-18,
-            created_at:2020-10-26
-        }
-        ...
-    ]
+    state : "[HTTP STATUS CODE]"
 }
 ```
 
 | Code |    Description     |
 |:----:|:------------------:|
-| 200  | 목록 가져오기 성공 |
-| 400  | 목록 가져오기 실패 |
+| 200  | comment DELETE 성공 |
+| 400  | comment DELETE 실패 |
 | 401  |     권한 없음      |
 
 ---
