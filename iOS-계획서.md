@@ -2,7 +2,7 @@
 * S018_박재현
 * S026_송민관
 
-### 시간
+### 회의 시간
 * 2020.10.26 15:30 ~ 18:30 
 
 ***
@@ -10,25 +10,25 @@
 ## 🧬요구사항 분석 (iOS)
 
 - 로그인 화면
-    - GitHub OAuth인증(keychain)
-    - APPLE OAuth인증(keychain)
-    - 나머지는 나중에 (로그인 / 회원가입)
+    - GitHub OAuth 인증 (keychain)
+    - APPLE OAuth 인증 (keychain)
+    - 나머지는 나중에 추가 구현 (로그인/회원가입)
 - 이슈 목록 화면
     - 이슈 목록
         - Collection View
-        - ❓ delete 가능한 지
-    - 새 이슈(3)
-    - 필터(4)
-    - Edit(5)
+        - ❓ swipe - delete 가능한 지 확인
+    - 새 이슈 (요구사항 3번)
+    - 필터 (요구사항 4번)
+    - Edit (요구사항 5번)
         - ❓ 네비게이션 push
-    - tap bar(6)
+    - tap bar (요구사항 6번)
 - 이슈 상세 화면
     - Comments 표시
     - modal → 편집 등
-    - 선택 사항들 추가 - 점점점 / 이모지 등
+    - 선택 사항들 추가 - edit기호 / 이모지 등
     - ❓ Edit ⇒ 수정 화면
 - 글 작성 화면 (← 새 이슈 / 수정 화면)
-    - ❓ 마크다운 - 찾아보고 결정
+    - ❓ 마크다운 - 조사하기
     - UIMenuController ⇒ Cut, Copy, Insert Photo (미리보기+ 로딩바)
         - [참고](https://zeddios.tistory.com/607)
 - 필터 화면
