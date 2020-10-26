@@ -28,12 +28,12 @@ ISSUE
     
 ASSIGNEE
     - id(PK) (number)
-    - IssueID(FK) (number)
-    - userID(FK) (number)
+    - issue_id(FK) (number)
+    - user_id(FK) (number)
     
 COMMENT
     - id(PK) (number)
-    - issue id(FK) (number)
+    - issue_id(FK) (number)
     - commenter (string)
     - body (string)
     - emoji (UNICODE 찾아보기) (number)
