@@ -139,7 +139,7 @@ EVENT
     - created_at (date)
 ```
 ### FE & BE 요구사항
-
+[WEB 계획서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B3%84%ED%9A%8D%EC%84%9C)
 
 ### iOS 요구사항
 
