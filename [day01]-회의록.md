@@ -46,4 +46,4 @@
 [branch strategy](https://github.com/boostcamp-2020/IssueTracker-3/wiki/branch-strategy)  
 
 ### 협업 규칙
-[Ground Rules]()
+[Ground Rules](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Ground-Rules)
