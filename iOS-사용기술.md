@@ -2,7 +2,7 @@
 * Xcode 12.1
 
 ## Language
-* Swift
+* Swift 5
 
 ## Library
 * [Alamofire[MIT]](https://github.com/Alamofire/Alamofire) 
