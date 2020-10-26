@@ -1,9 +1,9 @@
-# 그룹프로젝트 Group3 계획서
+# 그룹프로젝트 Group3 계획서 작성
 - 이슈 트래커 클론
 
 ## Github Issue Tracker
 
-### 요구사항 
+### 요구사항 분석
  - 로그인
     - OAuth ( Github, Apple )
     - LOCAL 로그인 ( Validation )
@@ -39,10 +39,10 @@
 
 ## 공통 요구 사항 📋
 
-### 저장소 
+### 저장소 생성
  - https://github.com/boostcamp-2020/IssueTracker-3
 
-### 브런치 규칙
+### 브랜치 규칙
 
 ![](https://i.imgur.com/bg0j9OX.png)
 (출처 : https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
