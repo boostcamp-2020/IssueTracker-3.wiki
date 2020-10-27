@@ -35,7 +35,7 @@ FULL STACK WEB 3
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
-|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [27]() | [28]() | [29]() | [30]() | [31]() |
+|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [27](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [28]() | [29]() | [30]() | [31]() |
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
 
