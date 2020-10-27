@@ -7,63 +7,102 @@
 ![image](https://user-images.githubusercontent.com/5876149/97155658-0aa66e00-17b9-11eb-9653-785155b74849.png)
 
 
-## 필요한 데이터베이스 Tables
-```jsonld=
-USER
-    - user_id(PK) (number)
-    - login_id(Unique,Not null) (string)
-    - password (string)
-    - image (string(url))
-    - created_at (date)
-    
-ISSUE
-    - id(PK)(number)
-    - title(string)
-    - body(text)
-    - author (string)
-    - state (open / close) (string)
-    - milestone_id (마일스톤 id) (number)
-    - created_at (date)
-    - closed_at (date)
-    
-ASSIGNEE
-    - id(PK) (number)
-    - issue_id(FK) (number)
-    - user_id(FK) (number)
-    
-COMMENT
-    - id(PK) (number)
-    - issue_id(FK) (number)
-    - commenter (string)
-    - body (string)
-    - emoji (UNICODE 찾아보기) (number)
-    - created_at (date)
-    
-LABEL
-    - id(PK)(number)
-    - name (string)
-    - description (string)
-    - color (string)
-    - created_at (date)
-    
-MILESTONE
-    - id(PK) (number)
-    - name (string)
-    - description (string)
-    - due_on(만료일) (date)
-    - created_at (date)
-    
-EVENT
-    - id(PK) (number)
-    - issue_id(FK) (number)
-    - actor (이벤트 발생시킨 사람) (string)
-    - log (string)
-    - created_at (date)
-```
-
 ## Schema SQL
 
-```mySQL=
-CRATE TABLE
+```sql=
+CREATE TABLE USER(
+id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
+login_id varchar(20) UNIQUE NOT NULL,
+password varchar(255) NOT NULL,
+img varchar(255) NOT NULL,
+created_at DATE NOT NULL
+);
+```
+
+```sql=
+CREATE TABLE COMMENT(
+    id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    user_id int NOT NULL,
+    body text,
+    emoji varchar(10),
+    created_at DATE NOT NULL,
+    FOREIGN KEY (user_id) REFERENCES USER(id) ON UPDATE CASCADE
+);
+```
+
+
+```sql=
+CREATE TABLE MILESTONE(
+    id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name varchar(20) UNIQUE NOT NULL,
+    description varchar(255),
+    due_date date,
+    created_at date
+);
+```
+
+```sql=
+CREATE TABLE ISSUE(
+    id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    title varchar(255) NOT NULL,
+    body text,
+    user_id int NOT NULL,
+    state tinyint(1) NOT NULL,
+    milestone_id int NOT NULL,
+    created_at date,
+    closed_at date,
+    FOREIGN KEY (user_id) REFERENCES USER(id) ON UPDATE CASCADE,
+    FOREIGN KEY (milestone_id) REFERENCES MILESTONE(id) ON UPDATE CASCADE
+);
+```
+
+
+```sql=
+CREATE TABLE LABELLIST (
+	id INT auto_increment NOT NULL PRIMARY KEY,
+	name VARCHAR(20),
+	description varchar(100),
+	color varchar(10),
+	created_at DATE
+);
+```
+```sql=
+CREATE TABLE LABELS (
+	id INT auto_increment NOT NULL PRIMARY KEY,
+    issue_id INT NOT NULL,
+    label_id INT NOT NULL,
+    FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE,
+    FOREIGN KEY (label_id) REFERENCES LABELLIST(id) ON UPDATE CASCADE
+);
+```
+```sql=
+CREATE TABLE ASSIGNEE (
+	id INT auto_increment NOT NULL PRIMARY KEY,
+    issue_id INT NOT NULL,
+    user_id INT NOT NULL,
+    FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE,
+    FOREIGN KEY (user_id) REFERENCES USER(id) ON UPDATE CASCADE
+);
+```
+```sql=
+CREATE TABLE EVENT (
+	id INT auto_increment NOT NULL PRIMARY KEY,
+    issue_id INT NOT NULL,
+    actor varchar(20),
+	log varchar(100),
+	created_at DATE,
+    FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE
+);
+```
+// mysql 이모지 사용
+```
+my.cnf파일 변경
+[mysqld]
+collation-server = utf8mb4_unicode_ci
+character-set-server = utf8mb4
+skip-character-set-client-handshake
+
+sql
+ALTER DATABASE itdb CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 
 ```
