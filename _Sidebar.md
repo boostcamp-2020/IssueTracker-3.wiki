@@ -4,7 +4,7 @@
   <summary>기획서</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">IOS</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">iOS</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B8%B0%ED%9A%8D%EC%84%9C">WEB</a> </li>
     </ul>
   </div>
@@ -18,7 +18,7 @@
   <summary>기술 스택</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0">IOS 사용기술</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0">iOS 사용기술</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0">WEB 사용기술</a> </li>
     </ul>
   </div>
@@ -32,7 +32,7 @@
   <summary>Code Convention</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-Convention">IOS Convention</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-Convention">iOS Convention</a> </li>
       <li> <a href="#">WEB Convention</a> </li>
     </ul>
   </div>
