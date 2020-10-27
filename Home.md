@@ -1,7 +1,7 @@
 # 🎉 이슈트래커 위키에 오신 것을 환영합니다. 🎉
 
 ## 👨‍💻 참여자
-IOS APP DEV 2  
+iOS APP DEV 2  
 FULL STACK WEB 3  
   
 `J049` : 김원호<br>
