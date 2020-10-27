@@ -22,10 +22,12 @@ CREATE TABLE USER(
 ```sql=
 CREATE TABLE COMMENT(
     id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    issue_id int NOT NULL,
     user_id int NOT NULL,
     body text,
     emoji varchar(10),
     created_at DATE NOT NULL,
+    FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE,
     FOREIGN KEY (user_id) REFERENCES USER(id) ON UPDATE CASCADE
 );
 ```
