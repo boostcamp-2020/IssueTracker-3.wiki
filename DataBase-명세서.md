@@ -11,11 +11,11 @@
 
 ```sql=
 CREATE TABLE USER(
-id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
-login_id varchar(20) UNIQUE NOT NULL,
-password varchar(255) NOT NULL,
-img varchar(255) NOT NULL,
-created_at DATE NOT NULL
+    id int NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    login_id varchar(20) UNIQUE NOT NULL,
+    password varchar(255) NOT NULL,
+    img varchar(255) NOT NULL,
+    created_at DATE NOT NULL
 );
 ```
 
@@ -59,16 +59,16 @@ CREATE TABLE ISSUE(
 
 ```sql=
 CREATE TABLE LABELLIST (
-	id INT auto_increment NOT NULL PRIMARY KEY,
-	name VARCHAR(20),
-	description varchar(100),
-	color varchar(10),
-	created_at DATE
-);
+    id INT auto_increment NOT NULL PRIMARY KEY,
+    name VARCHAR(20),
+    description varchar(100),
+    color varchar(10),
+    created_at DATE
+); 
 ```
 ```sql=
 CREATE TABLE LABELS (
-	id INT auto_increment NOT NULL PRIMARY KEY,
+    id INT auto_increment NOT NULL PRIMARY KEY,
     issue_id INT NOT NULL,
     label_id INT NOT NULL,
     FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE,
@@ -77,7 +77,7 @@ CREATE TABLE LABELS (
 ```
 ```sql=
 CREATE TABLE ASSIGNEE (
-	id INT auto_increment NOT NULL PRIMARY KEY,
+    id INT auto_increment NOT NULL PRIMARY KEY,
     issue_id INT NOT NULL,
     user_id INT NOT NULL,
     FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE,
@@ -86,11 +86,11 @@ CREATE TABLE ASSIGNEE (
 ```
 ```sql=
 CREATE TABLE EVENT (
-	id INT auto_increment NOT NULL PRIMARY KEY,
+    id INT auto_increment NOT NULL PRIMARY KEY,
     issue_id INT NOT NULL,
     actor varchar(20),
-	log varchar(100),
-	created_at DATE,
+    log varchar(100),
+    created_at DATE,
     FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE
 );
 ```
