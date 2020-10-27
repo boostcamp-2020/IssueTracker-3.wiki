@@ -11,7 +11,7 @@ FULL STACK WEB 3
 `S026` : 송민관
 
 ## 계획서 목록
-- [IOS](https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C)  
+- [iOS](https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C)  
 - [WEB](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## Rules
