@@ -4,7 +4,7 @@
 
 ## ERD 다이어 그램
 
-![image](https://user-images.githubusercontent.com/5876149/97155658-0aa66e00-17b9-11eb-9653-785155b74849.png)
+![image](https://user-images.githubusercontent.com/28282793/97316674-5d615200-18ad-11eb-952c-d92ed987d609.png)
 
 
 ## Schema SQL
