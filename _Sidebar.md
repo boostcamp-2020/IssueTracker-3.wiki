@@ -27,7 +27,7 @@
 ### 🤙이것만은 지켜요🤝
 [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Ground-Rules)  
 [Branch Strategy](https://github.com/boostcamp-2020/IssueTracker-3/wiki/branch-strategy)  
-[Commit Message]()
+[Commit Message](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Commit-message-Convention)
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
