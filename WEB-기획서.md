@@ -93,48 +93,72 @@
     - 이를 반영하여 progress bar를 그려준다.  
  - FE 에서 넘어온 데이터를 추가, 삭제, 수정한다. ( BE )
 
-## 계획 순서
-### BE
-1. 환경설정
-2. 로그인 Post , 로그아웃 Get
-3. 마일스톤 Get Post Patch Delete
-4. 레이블 Get Post Patch Delete
-5. 이슈 Get Post Patch(내용수정) , 
-6. 이슈 close,open 
-7. 이벤트 Get Post
-8. 코멘트 Get Post Patch Delete
-9. 예외처리
-
-### FE
-
-1. 외형 페이지 부터 제작
-2. 이벤트 + Routing
-3. 필요한 함수들 생각해서 테스트코드
-4. 테스트 기반으로 필요한 함수들 생성
-5. 이슈 페이지 Get 메소드 해서 가지고 오는걸로 실제로 반염함
-6. 필터 기능 개발
-7. Create 화면과 기능들 개발
-8. Edit 화면과 기능들 개발
-9. 전체 확인
 ## 🚗 개발기간
 
-#### 1주 (4일)
-    - 로그인, 회원가입 UI
+#### 1주 (4일) - DB, LOGIN, BE API 제작
+    - DataBase 정의
+        - TABLES
+        - Query
     - OAuth
         - Apple
         - Github
-    - 레이블, 마일스톤 UI
-      - Pair Programming으로 진행
-    -  
+    - 로그인, 로그아웃 API
+        - 암호화
+        - 로그인 하기 (POST)
+        - 로그아웃 하기 (GET)
+    - 이슈 관련 API
+        - 목록 가져오기 (GET)
+        - 목록 추가 (POST)
+        - 목록 변경 (PATCH)
+        - 목록 삭제 (DELETE)
+        - open/close 상태 변경(PATCH)
+    - 코멘트 관련 API
+        - comment 전체 가져오기 (GET)
+        - comment 추가 (POST)
+        - comment 수정 (PATCH)
+        - comment 삭제 (DELETE)
+    - 레이블 관련 API
+        - label 전체 가져오기 (GET)
+        - label 추가 (POST)
+        - label 수정 (PATCH)
+        - label 삭제 (DELETE)
+    - 마일스톤 관련 API
+        - Milestone 전체 가져오기 (GET)
+        - Milestone 추가 (POST)
+        - Milestone 수정 (PATCH)
+        - Milestone 삭제 (DELETE)
+    - LOGIN 화면
+        - 로그인토큰 확인
+        - 입력 창
+            - 로그인 버튼
+        - 회원가입 버튼
+            - 회원가입 창
+        - GitHub 로그인
+    - 예외 처리
+    - Unit Test
+    
 
-#### 2주 (4일) - (2주차 월요일 구체 계획 작성)
+#### 2주 (4일) - 라벨, 마일스톤, 리액트 라우팅, 이슈 목록
 
+    - 이슈 목록
+    - 라벨 화면
+    - 마일스톤 화면
+    - 리액트 라우팅
     - Unit Test
     - 리팩토링
 
-#### 3주 (4일) - (3주차 월요일 구체 계획 작성)
+#### 3주 (4일) - 이슈 (상세, 생성)
 
-
+    - 상세 이슈
+        - 사이드바
+            - 라벨 
+            - 마일스톤 설정
+                - 프로그레스바
+    - 이슈 생성
+        - 2초 stop 후 글자수 세기(커스텀 hook으로 개발)
+    - 필터링, 검색필터
+    - 마크다운 파서
+    
 
 ## 기타사항
 
