@@ -1,3 +1,5 @@
+### 회의시간 : 18:50 ~ 19:00
+
 ## WEB
 
 - express-generator-typescript > eslint 적용시 오류..
