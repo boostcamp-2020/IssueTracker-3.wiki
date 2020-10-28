@@ -13,9 +13,9 @@
 
 ### 1-1. Login
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  POST  | /login | Request 를 보내면 그에 맞게 |
+| Method | URL         | descripe                                    |
+|:------:| ----------- |:------------------------------------------- |
+|  POST  | /auth/login | 기본로그인 정보를 보내오면 로그인을 합니다. |
 
 **Request**
 ```json=
@@ -36,8 +36,8 @@
 
 Json Web Token 으로 보내줍니다. 
 
-| Code |  Description  |
-|:----:|:-------------:|
+| Code | Description |
+|:----:|:-----------:|
 | 201  | 로그인 성공 |
 | 400  | 로그인 실패 |
 
@@ -51,9 +51,9 @@ Json Web Token 으로 보내줍니다.
 
 ### 1-2. Logout
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  GET  | /logout | 토큰을 만료 시킵니다. |
+| Method | URL         | descripe                    |
+|:------:| ----------- |:--------------------------- |
+|  GET  | /auth/logout | 토큰을 만료 시킵니다. |
 
 
 
@@ -77,9 +77,9 @@ Json Web Token 으로 보내줍니다.
 
 ### 1-3. register
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  POST  | /register| 아이디와 패스워드,이미지를 보내주면 회원가입 합니다. |
+| Method | URL            | descripe                                             |
+|:------:| -------------- |:---------------------------------------------------- |
+|  POST  | /auth/register | 아이디와 패스워드,이미지를 보내주면 회원가입 합니다. |
 
 **Request**
 ```json=
@@ -102,15 +102,16 @@ Json Web Token 으로 보내줍니다.
 |:----:|:-------------:|
 | 201  | 회원가입 성공 |
 | 400  | 회원가입 실패 |
+
 ---
 
 ## 2. MileStone
 
 ### 2-1. Get
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  GET  | /milestone | 마일스톤 전체 목록을 가지고 옵니다. |
+| Method | URL        | descripe                            |
+|:------:| ---------- |:----------------------------------- |
+|  GET   | /milestone | 마일스톤 전체 목록을 가지고 옵니다. |
 
 
 마일스톤 전체 목록을 가지고 옵니다.
@@ -143,9 +144,9 @@ Json Web Token 으로 보내줍니다.
 ---
 ### 2-2. Post
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  POST  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에 추가합니다.|
+| Method | URL        | descripe                                              |
+|:------:| ---------- |:----------------------------------------------------- |
+|  POST  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에 추가합니다. |
 
 **Request**
 ```json=
@@ -175,13 +176,14 @@ Json Web Token 으로 보내줍니다.
 ---
 ### 2-3. Patch
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  Patch  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에 정보를 변경합니다.|
+| Method | URL        | descripe                                                     |
+|:------:| ---------- |:------------------------------------------------------------ |
+| Patch  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에 정보를 변경합니다. |
 
 **Request**
 ```json=
 {
+    id:"[milestone id]",
     name:"[milestone name]",
     description:"[milestone description]",
     dueOn:"[date]",
@@ -206,9 +208,9 @@ Json Web Token 으로 보내줍니다.
 ---
 ### 2-4. Delete
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  Delete  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에서 정보를 삭제합니다.|
+| Method | URL        | descripe                                                       |
+|:------:| ---------- |:-------------------------------------------------------------- |
+| Delete | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에서 정보를 삭제합니다. |
 
 **Request**
 ```json=
@@ -268,8 +270,8 @@ labellist를 json 으로 보내줍니다.
 
 ### 3-2. POST
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
+| Method | URL     |      descripe      |
+|:------:| ------- |:------------------|
 |  POST  | /labels | label을 추가합니다 |
 
 **Request**
@@ -298,23 +300,18 @@ HTTP status code를 보내줍니다.
 
 ### 3-3. PATCH
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  PATCH  | /labels | label 을 수정합니다. |
+| Method | URL     | descripe             |
+|:------:| ------- |:-------------------- |
+| PATCH  | /labels | label 을 수정합니다. |
 
 **Request**
 ```json=
 {
-    labels: [
-        {
-            id : "[id]",
-            name : "[label name]",
-            description : "[label description]",
-            color : "[label color #000000]",
-            createdAt : "[date]"
-        },
-        ...
-    ]
+    id : "[id]",
+    name : "[label name]",
+    description : "[label description]",
+    color : "[label color #000000]",
+    createdAt : "[date]"
 }
 ```
 **Response**
@@ -332,9 +329,16 @@ HTTP status code를 보내줍니다.
 
 ### 3-4. DELETE
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  DELETE  | /labels/:labelid | label을 삭제합니다. |
+| Method | URL              | descripe            |
+|:------:| ---------------- |:------------------- |
+| DELETE | /labels | label을 삭제합니다. |
+
+**Request**
+```json=
+{
+    id:"[id]"
+}
+```
 
 **Response**
 ```json=
@@ -359,9 +363,9 @@ HTTP status code를 보내줍니다.
 
 
 ### 4-1. GET
-| Method | URL        |           descripe            |
-|:------:| ---------- |:-----------------------------:|
-|  GET   | /issue     |    Issue 전부 불러옵니다.     |
+| Method | URL        | descripe                      |
+|:------:| ---------- |:----------------------------- |
+|  GET   | /issue     | Issue 전부 불러옵니다.        |
 |  GET   | /issue/:id | 해당 id의 Issue를 불러옵니다. |
 
 
@@ -417,9 +421,9 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 ---
 ### 4-2.POST
 
-| Method | URL    |        descripe        |
-|:------:| ------ |:----------------------:|
-|  POST   | /issue | Issue 를 추가합니다. |
+| Method | URL    | descripe             |
+|:------:| ------ |:-------------------- |
+|  POST  | /issue | Issue 를 추가합니다. |
 
 
 **Request**
@@ -427,7 +431,6 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 {
     issue: [
         {
-            id : "[id]",
             mailestoneID : "[mailestoneID]",
             title:"[issue title]",
             body:"[issue body]",
@@ -449,9 +452,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
                 },
                 ...
                 
-                ],
-                ...
-            
+                ]
             },
             
         },
@@ -476,9 +477,9 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 ---
 
 ### 4-3.PATCH
-| Method | URL    |        descripe        |
-|:------:| ------ |:----------------------:|
-|  PATCH   | /issue | Issue 를 수정합니다. |
+| Method | URL    | descripe             |
+|:------:| ------ |:-------------------- |
+| PATCH  | /issue | Issue 를 수정합니다. |
 
 
 **Request**
@@ -507,10 +508,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
                     image:"[URL]"
                 },
                 ...
-                
-                ],
-                ...
-            
+            ]
             },
             
         },
@@ -534,11 +532,10 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 
 ---
 
-### 4-4. StateChange
-| Method | URL    |        descripe        |
-|:------:| ------ |:----------------------:|
-|  GET   | /issue/open | issue 를 오픈합니다. |
-|  GET   | /issue/close | issue 를 닫습니다. |
+### 4-4. statechange
+| Method | URL                    | descripe                               |
+|:------:| ---------------------- |:-------------------------------------- |
+|  GET   | /issue/statechange/:id | 해당 id 에 issue 를 오픈/클로즈합니다. |
 
 **Response**
 ```json=
@@ -599,7 +596,7 @@ eventlist를 json 으로 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  GET  | /comments/issue/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
+|  GET  | /comments/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
 
 **Response**
 ```json=
@@ -628,7 +625,7 @@ eventlist를 json 으로 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  POST  | /comments/issue/:issueid | comment를 추가합니다. |
+|  POST  | /comment | comment를 추가합니다. |
 
 
 **Request**
@@ -658,11 +655,12 @@ eventlist를 json 으로 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  PATCH  | /comments/:commentid | comment 를 수정합니다. |
+|  PATCH  | /comment | comment 를 수정합니다. |
 
 **Request**
 ```json=
 {
+    id: "[commentId]",
     issueID : "[issueID]",
     userID : "[userID]",
     userName : "[userName]",
@@ -687,7 +685,14 @@ eventlist를 json 으로 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  DELETE  | /comment/:commentid | comment를 삭제합니다. |
+|  DELETE  | /comment | comment를 삭제합니다. |
+
+**Request**
+```json=
+{
+    id: "[commentId]"
+}
+```
 
 **Response**
 ```json=
