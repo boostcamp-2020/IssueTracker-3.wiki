@@ -75,6 +75,33 @@ Json Web Token 으로 보내줍니다.
 
 
 
+### 1-3. register
+
+| Method | URL    | descripe                    |
+|:------:| ------ |:--------------------------- |
+|  POST  | /register| 아이디와 패스워드,이미지를 보내주면 회원가입 합니다. |
+
+**Request**
+```json=
+{
+    userID:"[입력한 유저 아이디]",
+    password:"[입력한 유저 비밀번호]"
+}
+```
+이미지 업로드해서 보내주시면 됩니다. ( image URL 생성은 서버에서 합니다. )
+
+**Response**
+```json=
+{
+    state:"sucess",
+}
+```
+
+
+| Code |  Description  |
+|:----:|:-------------:|
+| 201  | 회원가입 성공 |
+| 400  | 회원가입 실패 |
 ---
 
 ## 2. MileStone
