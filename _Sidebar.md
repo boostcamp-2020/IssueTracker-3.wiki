@@ -33,7 +33,7 @@
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-Convention">iOS Convention</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-Convention">WEB Convention</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-Coding-Convention">WEB Convention</a> </li>
     </ul>
   </div>
 </details>
