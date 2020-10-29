@@ -15,7 +15,7 @@
 
 `nodeJS`
 
-`TypeScript` [링크](https://github.com/boostcamp-2020/IssueTracker-3/wiki/TypeScript)
+`TypeScript` [우리에게 있었던 일](https://github.com/boostcamp-2020/IssueTracker-3/wiki/TypeScript)
 
 `MySQL2/promise`
 
