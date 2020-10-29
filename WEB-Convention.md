@@ -1,3 +1,4 @@
 # WEB Convention
 
-웹 코딩 컨벤션은 진행하면서 맞춰가고 정리하도록 하겠습니다.
+- Parameter (매개변수) 앞에는 p를 붙입니다.  
+`ex) function (ploginID) { loginID = ploginID; }`
