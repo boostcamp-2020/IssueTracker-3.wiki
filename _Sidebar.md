@@ -46,6 +46,7 @@
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-26-20 day01 스크럼</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-27-20 day02 스크럼</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday03%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-28-20 day03 스크럼</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday04%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10-28-20 day04 스크럼</a> </li>
     </ul>
   </div>
 </details>
