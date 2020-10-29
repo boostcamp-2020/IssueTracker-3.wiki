@@ -58,7 +58,6 @@
 ```json=
 {
     state:"sucess",
-    jwt:"token123429123"
 }
 ```
 
