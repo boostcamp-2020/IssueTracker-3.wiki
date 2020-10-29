@@ -24,7 +24,7 @@ FULL STACK WEB 3
 데일리 스크럼을 통해서 <b>현재 상태를 서로 공유하고 보완할 방법</b>을 찾습니다.  
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
-|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [27](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday03%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [29]() | [30]() | [31]() |
+|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [27](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday03%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [29](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday04%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [30]() | [31]() |
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
  
