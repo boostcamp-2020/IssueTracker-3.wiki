@@ -1,0 +1,4 @@
+- Parameter (매개변수) 앞에는 p를 붙입니다.  
+`ex) function (ploginID) { loginID = ploginID; }`
+- Class 명은 대문자로 시작합니다.
+`ex) class Model { ... }`
