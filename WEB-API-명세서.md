@@ -124,7 +124,7 @@ Json Web Token 으로 보내줍니다.
             id:"[id]",
             name:"[milestone name]",
             description:"[description]",
-            dueOn:"[date]",
+            dueDate:"[date]",
             createdAt:"[date]"
         }
         ...
@@ -153,7 +153,7 @@ Json Web Token 으로 보내줍니다.
 {
     name:"[milestone name]",
     description:"[milestone description]",
-    dueOn:"[date]"
+    dueDate:"[date]"
 }
 ```
 마일스톤을 새로 추가합니다.
@@ -186,7 +186,7 @@ Json Web Token 으로 보내줍니다.
     id:"[milestone id]",
     name:"[milestone name]",
     description:"[milestone description]",
-    dueOn:"[date]",
+    dueDate:"[date]",
 }
 ```
 마일스톤을 변경합니다.
