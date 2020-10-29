@@ -29,8 +29,7 @@
 **Response**
 ```json=
 {
-    state:"sucess",
-    jwt:"token123429123"
+    state:"sucess"
 }
 ```
 
