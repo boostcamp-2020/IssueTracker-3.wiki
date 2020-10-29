@@ -1,3 +1,5 @@
+
+
 ## FrontEnd
 
 `React`
@@ -6,11 +8,12 @@
 
 `함수형 component`
 
-`axios`
 
 ## BackEnd
 
 `Express`
+
+`nodeJS`
 
 `TypeScript`
 
