@@ -2,9 +2,9 @@
 * Visual Studio Code
 
 ## Language
-- BE
+- BE :
 [TypeScript](https://github.com/boostcamp-2020/IssueTracker-3/wiki/TypeScript)
-- FE
+- FE :
 JavaScript
 
 ## Library
