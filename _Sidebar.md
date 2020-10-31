@@ -14,7 +14,7 @@
 - [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Lint Tools]()
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [Actions](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [Actions](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Github-Actions-%ED%99%9C%EC%9A%A9)
 <details>
   <summary>기술 스택</summary>
   <div markdown="1">
