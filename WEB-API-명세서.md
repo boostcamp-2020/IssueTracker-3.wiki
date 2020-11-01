@@ -1,12 +1,13 @@
 
 # API 명세서
 
-1. [Authentification](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authcation)
-2. [Milestone](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#2-milestone)
-3. [Label](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#3-label)
-4. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#4-issue)
-5. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-event)
-6. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-comment)
+1. [Authentification]()
+2. [Milestone]()
+3. [Labels]()
+4. [LabelList]()
+4. [Issue]()
+5. [Event]()
+6. [Comment]()
 
 ## 1. Authentification
 
@@ -380,12 +381,127 @@ HTTP status code를 보내줍니다.
 
 ---
 
+## 4. LabelList
 
 
-## 4. Issue
+### 4-1. Get
+
+| Method | URL    | descripe                    |
+|:------:| ------ |:--------------------------- |
+|  GET  | /labellist | 전체 label 목록을 가져옵니다. |
+
+**Response**
+```json=
+{
+    comments:[
+        {
+            id:"[label_id]",
+            name : "[issue_id]",
+            description: "[description]",
+            color: "[color]",
+            createdAt: "[date]"
+        }
+        ...
+    ]
+}
+```
+
+| Code |    Description     |
+|:----:|:------------------:|
+| 200  | SELECT 성공 |
+| 400  | SELECT 실패 |
+| 401  |     권한 없음      |
+
+### 4-2. POST
+
+| Method | URL    | descripe                    |
+|:------:| ------ |:--------------------------- |
+|  POST  | /labellist | label를 추가합니다. |
 
 
-### 4-1. GET
+**Request**
+```json=
+{
+    name : "[issue_id]",
+    description: "[description]",
+    color: "[color]
+}
+```
+**Response**
+```json=
+{
+    state : "[HTTP STATUS CODE]"
+}
+```
+
+| Code |    Description     |
+|:----:|:------------------:|
+| 200  |  INSERT 성공 |
+| 400  |  INSERT 실패 |
+| 401  |     권한 없음      |
+
+### 4-3. PATCH
+
+| Method | URL    | descripe                    |
+|:------:| ------ |:--------------------------- |
+|  PATCH  | /labellist | label 를 수정합니다. |
+
+**Request**
+```json=
+{
+    id: "[label_id]",
+    name : "[issue_id]",
+    description: "[description]",
+    color: "[color]
+}
+```
+**Response**
+```json=
+{
+    state : "[HTTP STATUS CODE]"
+}
+```
+
+| Code |    Description     |
+|:----:|:------------------:|
+| 200  | UPDATE 성공 |
+| 400  | UPDATE 실패 |
+| 401  |     권한 없음      |
+
+### 4-4. DELETE
+
+| Method | URL    | descripe                    |
+|:------:| ------ |:--------------------------- |
+|  DELETE  | /labellist | label를 삭제합니다. |
+
+**Request**
+```json=
+{
+    id: "[labelId]"
+}
+```
+
+**Response**
+```json=
+{
+    state : "[HTTP STATUS CODE]"
+}
+```
+
+| Code |    Description     |
+|:----:|:------------------:|
+| 200  | DELETE 성공 |
+| 400  | DELETE 실패 |
+| 401  |     권한 없음      |
+
+---
+
+
+
+## 5. Issue
+
+
+### 5-1. GET
 | Method | URL        | descripe                      |
 |:------:| ---------- |:----------------------------- |
 |  GET   | /issue     | Issue 전부 불러옵니다.        |
@@ -442,7 +558,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 | 500  |        서버의 알수없는 오류         |
 
 ---
-### 4-2.POST
+### 5-2.POST
 
 | Method | URL    | descripe             |
 |:------:| ------ |:-------------------- |
@@ -499,7 +615,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 
 ---
 
-### 4-3.PATCH
+### 5-3.PATCH
 | Method | URL    | descripe             |
 |:------:| ------ |:-------------------- |
 | PATCH  | /issue | Issue 를 수정합니다. |
@@ -555,7 +671,7 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 
 ---
 
-### 4-4. statechange
+### 5-4. statechange
 | Method | URL                    | descripe                               |
 |:------:| ---------------------- |:-------------------------------------- |
 |  GET   | /issue/statechange/:id | 해당 id 에 issue 를 오픈/클로즈합니다. |
@@ -576,9 +692,9 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 
 ---
 
-## 5. Event
+## 6. Event
 
-### 5-1. Get
+### 6-1. Get
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
@@ -613,9 +729,9 @@ eventlist를 json 으로 보내줍니다.
 
 ---
 
-## 6. Comment
+## 7. Comment
 
-### 6-1. Get
+### 7-1. Get
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
@@ -644,7 +760,7 @@ eventlist를 json 으로 보내줍니다.
 | 400  | comment SELECT 실패 |
 | 401  |     권한 없음      |
 
-### 6-2. POST
+### 7-2. POST
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
@@ -674,7 +790,7 @@ eventlist를 json 으로 보내줍니다.
 | 400  | Comment INSERT 실패 |
 | 401  |     권한 없음      |
 
-### 6-3. PATCH
+### 7-3. PATCH
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
@@ -704,7 +820,7 @@ eventlist를 json 으로 보내줍니다.
 | 400  | comment UPDATE 실패 |
 | 401  |     권한 없음      |
 
-### 6-4. DELETE
+### 7-4. DELETE
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
