@@ -393,7 +393,7 @@ HTTP status code를 보내줍니다.
 **Response**
 ```json=
 {
-    comments:[
+    labellist:[
         {
             id:"[label_id]",
             name : "[issue_id]",
