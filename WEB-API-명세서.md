@@ -3,8 +3,8 @@
 
 1. [Authentification](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authentification)
 2. [Milestone](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#2-milestone)
-3. [Labels](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#3-label)
-4. [LabelList](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#4-labellist)
+3. [Tag](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#3-label)
+4. [Label](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#4-labellist)
 4. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-issue)
 5. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-event)
 6. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#7-comment)
@@ -260,18 +260,18 @@ github 로그인으로 다이렉트 합니다.
 
 ---
 
-## 3. Label
+## 3. Tag
 
 ### 3-1. Get
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  GET  | /labels | label list를 불러옵니다. |
+|  GET  | /tag | issue에 적용된 label를 불러옵니다. |
 
 **Response**
 ```json=
 {
-    labels: [
+    tags: [
         {
             id : "[id]",
             name : "[label name]",
@@ -284,7 +284,7 @@ github 로그인으로 다이렉트 합니다.
 }
 ```
 
-labellist를 json 으로 보내줍니다. 
+tag를 json 으로 보내줍니다. 
 
 | Code |             Description             |
 |:----:|:-----------------------------------:|
@@ -296,16 +296,13 @@ labellist를 json 으로 보내줍니다.
 
 | Method | URL     |      descripe      |
 |:------:| ------- |:------------------|
-|  POST  | /labels | label을 추가합니다 |
+|  POST  | /tag | tag를 추가합니다 |
 
 **Request**
 ```json=
 {
-    id : "[id]",
-    name : "[label name]",
-    description : "[label description]",
-    color : "[label color #000000]",
-    createdAt : "[date]",
+    issueId : "[issueid],
+    labelId : "[labelid]
 }
 ```
 **Response**
@@ -322,40 +319,11 @@ HTTP status code를 보내줍니다.
 | 200  | db에 성공적으로 라벨 INSERT |
 | 500  | 서버의 알수없는 오류 |
 
-### 3-3. PATCH
-
-| Method | URL     | descripe             |
-|:------:| ------- |:-------------------- |
-| PATCH  | /labels | label 을 수정합니다. |
-
-**Request**
-```json=
-{
-    id : "[id]",
-    name : "[label name]",
-    description : "[label description]",
-    color : "[label color #000000]",
-    createdAt : "[date]"
-}
-```
-**Response**
-```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
-```
-HTTP status code를 보내줍니다.
-
-| Code | Description |
-|:----:|:-----------:|
-| 200  | db에서 라벨을 성공적으로 UPDATE |
-| 500  | 알수없는 오류 |
-
-### 3-4. DELETE
+### 3-3. DELETE
 
 | Method | URL              | descripe            |
 |:------:| ---------------- |:------------------- |
-| DELETE | /labels | label을 삭제합니다. |
+| DELETE | /tag | tag를 삭제합니다. |
 
 **Request**
 ```json=
@@ -381,19 +349,19 @@ HTTP status code를 보내줍니다.
 
 ---
 
-## 4. LabelList
+## 4. Label
 
 
 ### 4-1. Get
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  GET  | /labellist | 전체 label 목록을 가져옵니다. |
+|  GET  | /label | 전체 label 목록을 가져옵니다. |
 
 **Response**
 ```json=
 {
-    labellist:[
+    labels:[
         {
             id:"[label_id]",
             name : "[issue_id]",
@@ -416,7 +384,7 @@ HTTP status code를 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  POST  | /labellist | label를 추가합니다. |
+|  POST  | /label | label를 추가합니다. |
 
 
 **Request**
@@ -444,7 +412,7 @@ HTTP status code를 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  PATCH  | /labellist | label 를 수정합니다. |
+|  PATCH  | /label | label 를 수정합니다. |
 
 **Request**
 ```json=
@@ -472,7 +440,7 @@ HTTP status code를 보내줍니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  DELETE  | /labellist | label를 삭제합니다. |
+|  DELETE  | /label | label를 삭제합니다. |
 
 **Request**
 ```json=
