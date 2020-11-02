@@ -266,18 +266,21 @@ github 로그인으로 다이렉트 합니다.
 
 | Method | URL    | descripe                    |
 |:------:| ------ |:--------------------------- |
-|  GET  | /tag | issue에 적용된 label를 불러옵니다. |
+|  GET  | /tag/:issueId | issue에 적용된 label를 불러옵니다. |
 
 **Response**
 ```json=
 {
     tags: [
         {
-            id : "[id]",
-            name : "[label name]",
-            description : "[label description]",
-            color : "[label color #000000]",
-            createdAt : "[date]"
+            issue_id: "[id]",
+            label: {
+                id : "[id]",
+                name : "[label name]",
+                description : "[label description]",
+                color : "[label color #000000]",
+                createdAt : "[date]"
+            }
         },
         ...
     ]
