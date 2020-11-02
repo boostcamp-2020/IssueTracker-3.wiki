@@ -62,7 +62,7 @@ CREATE TABLE ISSUE(
 
 
 ```sql=
-CREATE TABLE LABELLIST (
+CREATE TABLE LABEL (
     id INT auto_increment NOT NULL PRIMARY KEY,
     name VARCHAR(20),
     description varchar(100),
@@ -71,12 +71,12 @@ CREATE TABLE LABELLIST (
 ); 
 ```
 ```sql=
-CREATE TABLE LABELS (
+CREATE TABLE TAG (
     id INT auto_increment NOT NULL PRIMARY KEY,
     issue_id INT NOT NULL,
     label_id INT NOT NULL,
     FOREIGN KEY (issue_id) REFERENCES ISSUE(id) ON UPDATE CASCADE,
-    FOREIGN KEY (label_id) REFERENCES LABELLIST(id) ON UPDATE CASCADE
+    FOREIGN KEY (label_id) REFERENCES LABEL(id) ON UPDATE CASCADE
 );
 ```
 ```sql=
