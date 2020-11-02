@@ -2,7 +2,7 @@
 [개요](https://github.com/boostcamp-2020/IssueTracker-3/wiki)
   ### 기획서 
 <details>
-  <summary>🍎iOS</summary>
+  <summary>🍎 iOS</summary>
     <div markdown="1">
        <ul>
          <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">iOS-1</a> </li>
@@ -11,7 +11,7 @@
     </div>
 </details>
 <details>
-  <summary>🕸WEB</summary>
+  <summary>🕸 WEB</summary>
     <div markdown="1">
        <ul>
          <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B8%B0%ED%9A%8D%EC%84%9C">WEB</a> </li>
