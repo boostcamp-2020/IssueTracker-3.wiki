@@ -93,6 +93,7 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
+      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday06%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">11-02-20 day06 회의록</a> </li>
     </ul>
   </div>
 </details>
