@@ -11,7 +11,7 @@
 - Action Function
    - Button : (Button이름)+Touched
 
-### Class 네이밍
+### Class & Struct 네이밍
 
 ### Protocol 네이밍
 
