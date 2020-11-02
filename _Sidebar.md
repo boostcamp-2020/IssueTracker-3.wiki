@@ -1,14 +1,24 @@
 ### IssueTracker Group 3
 [개요](https://github.com/boostcamp-2020/IssueTracker-3/wiki)
+  ### 기획서 
 <details>
-  <summary>기획서</summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">iOS</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B8%B0%ED%9A%8D%EC%84%9C">WEB</a> </li>
-    </ul>
-  </div>
+  <summary>🍎iOS</summary>
+    <div markdown="1">
+       <ul>
+         <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">iOS-1</a> </li>
+         <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C-week2">iOS-2</a> </li>
+       </ul>
+    </div>
 </details>
+<details>
+  <summary>🕸WEB</summary>
+    <div markdown="1">
+       <ul>
+         <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-%EA%B8%B0%ED%9A%8D%EC%84%9C">WEB</a> </li>
+       </ul>
+    </div>
+</details>
+      
 
 ### 📃Documents
 - [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
