@@ -262,40 +262,7 @@ github 로그인으로 다이렉트 합니다.
 
 ## 3. Tag
 
-### 3-1. Get
-
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  GET  | /tag/:issueId | issue에 적용된 label를 불러옵니다. |
-
-**Response**
-```json=
-{
-    tags: [
-        {
-            issue_id: "[id]",
-            label: {
-                id : "[id]",
-                name : "[label name]",
-                description : "[label description]",
-                color : "[label color #000000]",
-                createdAt : "[date]"
-            }
-        },
-        ...
-    ]
-}
-```
-
-tag를 json 으로 보내줍니다. 
-
-| Code |             Description             |
-|:----:|:-----------------------------------:|
-| 200  | db에서 라벨목록을 성공적으로 SELECT |
-| 400  |      잘못된 클라이언트의 요청       |
-| 500  |        서버의 알수없는 오류         |
-
-### 3-2. POST
+### 3-1. POST
 
 | Method | URL     |      descripe      |
 |:------:| ------- |:------------------|
@@ -322,7 +289,7 @@ HTTP status code를 보내줍니다.
 | 200  | db에 성공적으로 라벨 INSERT |
 | 500  | 서버의 알수없는 오류 |
 
-### 3-3. DELETE
+### 3-2. DELETE
 
 | Method | URL              | descripe            |
 |:------:| ---------------- |:------------------- |
@@ -476,7 +443,6 @@ HTTP status code를 보내줍니다.
 | Method | URL        | descripe                      |
 |:------:| ---------- |:----------------------------- |
 |  GET   | /issue     | Issue 전부 불러옵니다.        |
-|  GET   | /issue/:id | 해당 id의 Issue를 불러옵니다. |
 
 
 **Response**
@@ -520,7 +486,7 @@ HTTP status code를 보내줍니다.
 }
 ```
 
-id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든 issue 를 보여줍니다.
+모든 issue 를 보여줍니다.
 
 | Code |             Description             |
 |:----:|:-----------------------------------:|
@@ -539,35 +505,13 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 **Request**
 ```json=
 {
-    issue: [
+    issue: 
         {
             mailestoneID : "[mailestoneID]",
             title:"[issue title]",
             body:"[issue body]",
             author:"[issue author]",
-            labels: {[
-                {
-                    id : "[id]",
-                    name : "[label name]",
-                    description : "[label description]",
-                    color : "[label color #000000]",
-                    createdAt : "[date]"
-                },
-                ...
-            ]},
-            assignee: {
-                user : [{
-                    id : "[id]",
-                    image:"[URL]"
-                },
-                ...
-                
-                ]
-            },
-            
-        },
-        ...
-    ]
+        }
 }
 ```
 **Response**
@@ -595,35 +539,13 @@ id를 파라매터로 가졌을 때는 한개의 issue 만, 아닌 경우 모든
 **Request**
 ```json=
 {
-    issue: [
+    issue: 
         {
-            id : "[id]",
             mailestoneID : "[mailestoneID]",
             title:"[issue title]",
             body:"[issue body]",
             author:"[issue author]",
-            labels: {[
-                {
-                    id : "[id]",
-                    name : "[label name]",
-                    description : "[label description]",
-                    color : "[label color #000000]",
-                    createdAt : "[date]"
-                },
-                ...
-            ]},
-            assignee: {
-                user : [{
-                    id : "[id]",
-                    image:"[URL]"
-                },
-                ...
-            ]
-            },
-            
-        },
-        ...
-    ]
+        }
 }
 ```
 **Response**
