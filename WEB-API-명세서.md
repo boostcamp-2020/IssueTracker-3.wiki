@@ -308,8 +308,8 @@ github 로그인으로 다이렉트 합니다.
 
 ```json=
 {
-    labels : [
-    	label_id : "[label_id]",
+    tags : [
+    	[label_id],
     	...
     ]
 }
