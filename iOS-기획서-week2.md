@@ -112,7 +112,7 @@ https://developer.apple.com/documentation/uikit/views_and_controls/collection_vi
 
 ### 일별 분류
 #### 11.2 (월)
-- 전체 UI 만들기
+- 이번주 전체 UI 만들기
     - 이슈 목록 화면 | 글 작성/수정 화면 | 상세 화면 | 필터 화면
 - Issue 관련 Test Code 작성
     - Issue Dummy Data
