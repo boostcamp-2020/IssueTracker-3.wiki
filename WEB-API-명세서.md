@@ -1,13 +1,17 @@
 
+
 # API 명세서
+
+### ⚠ Database와 맞추기 위해서 모든 값은 camel case가 아닌 sneak case를 사용합니다.⚠ 
 
 1. [Authentification](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authentification)
 2. [Milestone](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#2-milestone)
 3. [Tag](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#3-tag)
 4. [Label](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#4-label)
-4. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-issue)
-5. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-event)
-6. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#7-comment)
+5. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-issue)
+6. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-event)
+7. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#7-comment)
+8. [Assignee](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#8-assignee)
 
 ## 1. Authentification
 
@@ -15,28 +19,30 @@
 ### 1-1. Login
 
 | Method | URL         | descripe                                    |
-|:------:| ----------- |:------------------------------------------- |
+| :----: | ----------- | :------------------------------------------ |
 |  POST  | /auth/login | 기본로그인 정보를 보내오면 로그인을 합니다. |
 
 **Request**
+
 ```json=
 {
-    userID:"[입력한 유저 아이디]",
+    user_id:"[입력한 유저 아이디]",
     password:"[입력한 유저 비밀번호]"
 }
 ```
+
 로그인 페이지에 입력된 아이디와 비밀번호를 보내 줍니다.
 
 **Response**
+
 ```json=
 {
-    state:"sucess",
-    jwt:"[jwt Token]"
+    state:"sucess"
 }
 ```
 
 | Code | Description |
-|:----:|:-----------:|
+| :--: | :---------: |
 | 201  | 로그인 성공 |
 | 400  | 로그인 실패 |
 
@@ -50,13 +56,14 @@
 
 ### 1-2. Logout
 
-| Method | URL         | descripe                    |
-|:------:| ----------- |:--------------------------- |
-|  GET  | /auth/logout | 토큰을 만료 시킵니다. |
+| Method | URL          | descripe              |
+| :----: | ------------ | :-------------------- |
+|  GET   | /auth/logout | 토큰을 만료 시킵니다. |
 
 
 
 **Response**
+
 ```json=
 {
     state:"sucess",
@@ -64,10 +71,10 @@
 ```
 
 
-|  Code  |  Description  |
-|:------:|:-------------:|
-| sucess | 로그아웃 성공 |
-|  400   | 로그아웃 실패 |
+| Code |  Description  |
+| :--: | :-----------: |
+| 201  | 로그아웃 성공 |
+| 400  | 로그아웃 실패 |
 
 
 ---
@@ -75,28 +82,31 @@
 ### 1-3. register
 
 | Method | URL            | descripe                                             |
-|:------:| -------------- |:---------------------------------------------------- |
+| :----: | -------------- | :--------------------------------------------------- |
 |  POST  | /auth/register | 아이디와 패스워드,이미지를 보내주면 회원가입 합니다. |
 
 **Request**
+
 ```json=
 {
-    userID:"[입력한 유저 아이디]",
+    user_id:"[입력한 유저 아이디]",
     password:"[입력한 유저 비밀번호]"
 }
 ```
+
 이미지 업로드해서 보내주시면 됩니다. ( image URL 생성은 서버에서 합니다. )
 
 **Response**
+
 ```json=
 {
-    state:"sucess"
+    state:"sucess",
 }
 ```
 
 
 | Code |  Description  |
-|:----:|:-------------:|
+| :--: | :-----------: |
 | 201  | 회원가입 성공 |
 | 400  | 회원가입 실패 |
 
@@ -106,23 +116,23 @@
 ### 1-4. Github Login
 
 | Method | URL          | descripe                          |
-|:------:| ------------ |:--------------------------------- |
-|  GET   | /auth/github | github 를 이용한 로그인을 합니다. |
+| :----: | ------------ | :-------------------------------- |
+|  POST  | /auth/github | github 를 이용한 로그인을 합니다. |
 
 github 로그인으로 다이렉트 합니다.
 
 **Response**
+
 ```json=
 {
-    state:"sucess",
-    jwt:"[jwt Token]"
+    state:"sucess"
     // 실패시 fail 로 나옵니다.
 }
 ```
 
 
 | Code | Description |
-|:----:|:-----------:|
+| :--: | :---------: |
 | 201  | 로그인 성공 |
 | 400  | 로그인 실패 |
 
@@ -131,41 +141,6 @@ github 로그인으로 다이렉트 합니다.
 
 ---
 
-### 1-5. Apple Login
-
-| Method | URL         | descripe                                    |
-|:------:| ----------- |:------------------------------------------- |
-|  POST  | /auth/apple  | apple 를 이용한 로그인을 합니다. |
-
-apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
-
-**Request**
-```json=
-{
-    수정요함
-    // 실패시 fail 로 나옵니다.
-}
-```
-
-**Response**
-```json=
-{
-    state:"sucess",
-    jwt:"[jwt Token]"
-    // 실패시 fail 로 나옵니다.
-}
-```
-
-
-| Code | Description |
-|:----:|:-----------:|
-| 201  | 로그인 성공 |
-| 400  | 로그인 실패 |
-
-
-
-
----
 ## 2. MileStone
 
 ### 2-1. Get
@@ -307,44 +282,37 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
 
 ### 3-1. GET
 
-| Method | URL           | descripe         |
-| :----: | ------------- | :--------------- |
-|  GET   | /tag/:issueid | tag를 가져옵니다 |
+| Method | URL           | descripe                      |
+| :----: | ------------- | :---------------------------- |
+|  GET   | /tag/:issueid | 해당 이슈의 라벨을 가져옵니다 |
 
 **Response**
 
 ```json=
 {
-    issue_id : "[issue_id]",
-    tags : [
-    	id : "[tag id]"
-    	label : { 
-    		label_name : "[label_name]"
-    		label_color : "[label_color]"
-    	},
-    	...
-    ]
+   [
+   		id : [tag_id],
+   		name : [label_name],
+   		color : [label_color]
+   ]
+   ...
 }
 ```
 
-HTTP status code를 보내줍니다.
-
-| Code |         Description         |
-| :--: | :-------------------------: |
-| 200  | db에 성공적으로 라벨 INSERT |
-| 500  |    서버의 알수없는 오류     |
-
 ### 3-2. PATCH
 
-| Method | URL  | descripe          |
-| :----: | ---- | :---------------- |
-| DELETE | /tag | tag를 삭제합니다. |
+| Method | URL           | descripe                       |
+| :----: | ------------- | :----------------------------- |
+| PATCH  | /tag/:issueid | 해당 이슈의 라벨을 수정합니다. |
 
 **Request**
 
 ```json=
 {
-    id:"[id]"
+    labels : [
+    	label_id : "[label_id]",
+    	...
+    ]
 }
 ```
 
@@ -356,10 +324,10 @@ HTTP status code를 보내줍니다.
 
 HTTP status code를 보내줍니다.
 
-| Code |           Description           |
-| :--: | :-----------------------------: |
-| 200  | db에서 라벨을 성공적으로 DELETE |
-| 500  |      서버의 알수없는 오류       |
+| Code |       Description       |
+| :--: | :---------------------: |
+| 200  | 해당 이슈의 라벨을 수정 |
+| 500  |  서버의 알수없는 오류   |
 
 
 ---
@@ -793,14 +761,12 @@ eventlist를 json 으로 보내줍니다.
 
 ```json=
 {
-    issue_id : "[issue_id]",
-    assginees : [
-    	{ 
-    		[user_id] , 
-    		[img] 
-    	},
-    	...
-    ]
+    [
+    	id : "[assignee_id]",
+    	login_id : "[login_id]",
+    	img : "[img_url]"
+    ],
+    ...
 }
 ```
 
@@ -832,3 +798,4 @@ eventlist를 json 으로 보내줍니다.
 | 200  | ASSIGNEE PATCH 성공 |
 | 400  | ASSIGNEE PATCH실패  |
 | 401  |      권한 없음      |
+
