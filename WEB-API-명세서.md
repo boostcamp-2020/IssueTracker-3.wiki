@@ -651,7 +651,7 @@ eventlist를 json 으로 보내줍니다.
 
 | Method | URL                | descripe                                |
 | :----: | ------------------ | :-------------------------------------- |
-|  GET   | /comments/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
+|  GET   | /comment/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
 
 **Response**
 
