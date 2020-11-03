@@ -11,7 +11,6 @@
 5. [Issue](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#5-issue)
 6. [Event](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#6-event)
 7. [Comment](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#7-comment)
-8. [Assignee](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#8-assignee)
 
 ## 1. Authentification
 
@@ -348,7 +347,7 @@ HTTP status code를 보내줍니다.
     labels:[
         {
             id:"[label_id]",
-            name : "[issue_id]",
+            name : "[label_name]",
             description: "[description]",
             color: "[color]",
             created_at: "[date]"
@@ -375,7 +374,7 @@ HTTP status code를 보내줍니다.
 
 ```json=
 {
-    name : "[issue_id]",
+    name : "[label_name]",
     description: "[description]",
     color: "[color]
 }
@@ -510,13 +509,10 @@ HTTP status code를 보내줍니다.
 
 ```json=
 {
-    issue: 
-        {
-            mailestone_id : "[mailestone_id]",
-            title:"[issue title]",
-            body:"[issue body]",
-            author:"[issue author]",
-        }
+    mailestone_id : "[mailestone_id]",
+    title:"[issue title]",
+    body:"[issue body]",
+    author:"[issue author]",
 }
 ```
 
@@ -546,13 +542,14 @@ HTTP status code를 보내줍니다.
 
 ```json=
 {
-    issue: 
-        {
-            mailestone_id : "[mailestone_id]",
-            title:"[issue title]",
-            body:"[issue body]",
-            author:"[issue author]",
-        }
+    id : [id],
+    title : ["title"],
+    body : ["body"],
+    user_id : ["user_id"],
+    created_at : ["created_at"],
+    closed_at : ["closed_at"],
+    state : true
+    milestone_id : [milestone_id]
 }
 ```
 
@@ -596,9 +593,9 @@ HTTP status code를 보내줍니다.
 
 ### 6-1. Get
 
-| Method | URL    | descripe                 |
-| :----: | ------ | :----------------------- |
-|  GET   | /event | event 목록을 불러옵니다. |
+| Method | URL            | descripe                              |
+| :----: | -------------- | :------------------------------------ |
+|  GET   | /event/issueid | 해당 issue의 event 목록을 불러옵니다. |
 
 **Response**
 
@@ -608,8 +605,8 @@ HTTP status code를 보내줍니다.
         {
             id : "[id]",
             issue_id : "[issue_id]"
-            user_id : "[user name]",
-            log : "[log string]",
+            user_id : "[user_name]",
+            log : "[log]",
             created_at : "[date]"
         },
         ...
@@ -619,13 +616,32 @@ HTTP status code를 보내줍니다.
 
 eventlist를 json 으로 보내줍니다. 
 
+### 6-2. POST
+
+| Method | URL            | descripe                         |
+| :----: | -------------- | :------------------------------- |
+|  POST  | /event/issueid | 해당 issue에 event를 추가합니다. |
+
+**Resquest**
+
+```json=
+{
+    user_id : [user_id],
+    log : ["log"]
+}
+```
+
+**Response**
+
+```json=
+[HTTP STATUS CODE]
+```
+
 | Code |              Description               |
 | :--: | :------------------------------------: |
 | 200  | db에서 이벤트 목록을 성공적으로 읽어옴 |
 | 400  |        잘못된 클라이언트의 요청        |
 | 500  |          서버의 알수없는 오류          |
-
-
 
 ---
 
@@ -655,12 +671,6 @@ eventlist를 json 으로 보내줍니다.
 }
 ```
 
-| Code |     Description     |
-| :--: | :-----------------: |
-| 200  | comment SELECT 성공 |
-| 400  | comment SELECT 실패 |
-| 401  |      권한 없음      |
-
 ### 7-2. POST
 
 | Method | URL      | descripe              |
@@ -671,11 +681,10 @@ eventlist를 json 으로 보내줍니다.
 
 ```json=
 {
-    issue_id : "[issue_id]",
-    user_id : "[user_id]",
-    user_name : "[user_name]",
-    body : "[commentContent]",
-    created_at : "[date]"
+    issue_id : ["issue_id"],
+    user_id : ["user_id"],
+    body : ["body"],
+    emoji : ["emoji"]
 }
 ```
 
@@ -701,11 +710,11 @@ eventlist를 json 으로 보내줍니다.
 
 ```json=
 {
-    id: "[commentId]",
-    issue_id : "[issue_id]",
-    user_id : "[user_id]",
-    userName : "[userName]",
-    body : "[commentContent]"
+    id: [id],
+    issue_id : [issue_id],
+    user_id : [user_id],
+    body : ["commentContent"],
+    emoji : ["emoji"]
 }
 ```
 
@@ -781,7 +790,7 @@ eventlist를 json 으로 보내줍니다.
 ```json=
 {
     assignees : [
-    	user_id : "[user_id]",
+    	[user_id],
     	...
     ]
 }
