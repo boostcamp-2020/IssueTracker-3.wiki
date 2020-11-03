@@ -126,3 +126,19 @@ https://developer.apple.com/documentation/uikit/views_and_controls/collection_vi
 - 글 상세화면 끝내기
 #### 11.5 (목)
 - 글 작성/수정 화면 완성
+
+---
+### View 상세 논의
+> 2020.11.3(화) 오전
+
+- Issue List : Diffable & CollectionView (Flow || Compositional)
+- Issue Filter : table view + compositional(?)
+- Issue Detail : Collection View
+    - Bottom Sheet : CollectionView Compositional
+- Create/Edit Issue : 재사용 가능한 View
+
+
+- Lable : CollectionView
+    - Pop up : 재사용 가능한 View
+- MileStone : CollectionView
+    - Pop up : 재사용 가능한 View
