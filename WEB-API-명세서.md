@@ -166,24 +166,19 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
 
 
 ---
-
-
-
-
----
-
 ## 2. MileStone
 
 ### 2-1. Get
 
 | Method | URL        | descripe                            |
-|:------:| ---------- |:----------------------------------- |
+| :----: | ---------- | :---------------------------------- |
 |  GET   | /milestone | 마일스톤 전체 목록을 가지고 옵니다. |
 
 
 마일스톤 전체 목록을 가지고 옵니다.
 
 **Response**
+
 ```json=
 {
     milestones:[
@@ -191,8 +186,8 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
             id:"[id]",
             name:"[milestone name]",
             description:"[description]",
-            dueDate:"[date]",
-            createdAt:"[date]"
+            due_date:"[date]",
+            created_at:"[date]"
         }
         ...
     ]
@@ -200,7 +195,7 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
 ```
 
 | Code |    Description     |
-|:----:|:------------------:|
+| :--: | :----------------: |
 | 200  | 목록 가져오기 성공 |
 | 400  | 목록 가져오기 실패 |
 | 401  |     권한 없음      |
@@ -209,93 +204,98 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
 
 
 ---
+
 ### 2-2. Post
 
 | Method | URL        | descripe                                              |
-|:------:| ---------- |:----------------------------------------------------- |
+| :----: | ---------- | :---------------------------------------------------- |
 |  POST  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에 추가합니다. |
 
 **Request**
+
 ```json=
 {
     name:"[milestone name]",
     description:"[milestone description]",
-    dueDate:"[date]"
+    due_date:"[date]"
 }
 ```
+
 마일스톤을 새로 추가합니다.
 
 **Response**
+
 ```json=
-{
-    id:"[id]",
-    state:"[state]"
-}
+[HTTP STATUS CODE]
 ```
 
 | Code |    Description     |
-|:----:|:------------------:|
+| :--: | :----------------: |
 | 200  | 목록 가져오기 성공 |
 | 400  | 목록 가져오기 실패 |
 | 401  |     권한 없음      |
 
 
 ---
+
 ### 2-3. Patch
 
 | Method | URL        | descripe                                                     |
-|:------:| ---------- |:------------------------------------------------------------ |
+| :----: | ---------- | :----------------------------------------------------------- |
 | Patch  | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에 정보를 변경합니다. |
 
 **Request**
+
 ```json=
 {
     id:"[milestone id]",
     name:"[milestone name]",
     description:"[milestone description]",
-    dueDate:"[date]",
+    due_date:"[date]",
 }
 ```
+
 마일스톤을 변경합니다.
 
 **Response**
+
 ```json=
-{
-    state:"[state]"
-}
+[HTTP STATUS CODE]
 ```
 
 | Code |    Description     |
-|:----:|:------------------:|
+| :--: | :----------------: |
 | 200  | 마일스톤 변경 성공 |
 | 400  | 마일스톤 변경 실패 |
 | 401  |     권한 없음      |
 
 
 ---
+
 ### 2-4. Delete
 
-| Method | URL        | descripe                                                       |
-|:------:| ---------- |:-------------------------------------------------------------- |
+| Method | URL        | descripe                                                     |
+| :----: | ---------- | :----------------------------------------------------------- |
 | Delete | /milestone | Request 를 보내면 그에 맞게 마일스톤 DB에서 정보를 삭제합니다. |
 
 **Request**
+
 ```json=
 {
     id:"[id]"
 }
 ```
+
 마일스톤을 삭제합니다.
 
 **Response**
+
 ```json=
-{
-    state:"[state]"
-}
+[HTTP STATUS CODE]
 ```
 
 | Code |    Description     |
-|:----:|:------------------:|
+| :--: | :----------------: |
 | 200  | 마일스톤 삭제 성공 |
 | 400  | 마일스톤 삭제 실패 |
 | 401  |     권한 없음      |
@@ -305,40 +305,43 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
 
 ## 3. Tag
 
-### 3-1. POST
+### 3-1. GET
 
-| Method | URL     |      descripe      |
-|:------:| ------- |:------------------|
-|  POST  | /tag | tag를 추가합니다 |
+| Method | URL           | descripe         |
+| :----: | ------------- | :--------------- |
+|  GET   | /tag/:issueid | tag를 가져옵니다 |
 
-**Request**
-```json=
-{
-    issueId : "[issueid],
-    labelId : "[labelid]
-}
-```
 **Response**
+
 ```json=
 {
-    state : "[HTTP STATUS CODE]"
+    issue_id : "[issue_id]",
+    tags : [
+    	id : "[tag id]"
+    	label : { 
+    		label_name : "[label_name]"
+    		label_color : "[label_color]"
+    	},
+    	...
+    ]
 }
 ```
 
 HTTP status code를 보내줍니다.
 
-| Code | Description |
-|:----:|:-----------:|
+| Code |         Description         |
+| :--: | :-------------------------: |
 | 200  | db에 성공적으로 라벨 INSERT |
-| 500  | 서버의 알수없는 오류 |
+| 500  |    서버의 알수없는 오류     |
 
-### 3-2. DELETE
+### 3-2. PATCH
 
-| Method | URL              | descripe            |
-|:------:| ---------------- |:------------------- |
+| Method | URL  | descripe          |
+| :----: | ---- | :---------------- |
 | DELETE | /tag | tag를 삭제합니다. |
 
 **Request**
+
 ```json=
 {
     id:"[id]"
@@ -346,18 +349,17 @@ HTTP status code를 보내줍니다.
 ```
 
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
 HTTP status code를 보내줍니다.
 
-| Code | Description |
-|:----:|:-----------:|
+| Code |           Description           |
+| :--: | :-----------------------------: |
 | 200  | db에서 라벨을 성공적으로 DELETE |
-| 500  | 서버의 알수없는 오류 |
+| 500  |      서버의 알수없는 오류       |
 
 
 ---
@@ -367,11 +369,12 @@ HTTP status code를 보내줍니다.
 
 ### 4-1. Get
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  GET  | /label | 전체 label 목록을 가져옵니다. |
+| Method | URL    | descripe                      |
+| :----: | ------ | :---------------------------- |
+|  GET   | /label | 전체 label 목록을 가져옵니다. |
 
 **Response**
+
 ```json=
 {
     labels:[
@@ -380,27 +383,28 @@ HTTP status code를 보내줍니다.
             name : "[issue_id]",
             description: "[description]",
             color: "[color]",
-            createdAt: "[date]"
+            created_at: "[date]"
         }
         ...
     ]
 }
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
+| Code | Description |
+| :--: | :---------: |
 | 200  | SELECT 성공 |
 | 400  | SELECT 실패 |
-| 401  |     권한 없음      |
+| 401  |  권한 없음  |
 
 ### 4-2. POST
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
+| Method | URL    | descripe            |
+| :----: | ------ | :------------------ |
 |  POST  | /label | label를 추가합니다. |
 
 
 **Request**
+
 ```json=
 {
     name : "[issue_id]",
@@ -408,26 +412,27 @@ HTTP status code를 보내줍니다.
     color: "[color]
 }
 ```
+
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
-| 200  |  INSERT 성공 |
-| 400  |  INSERT 실패 |
-| 401  |     권한 없음      |
+| Code | Description |
+| :--: | :---------: |
+| 200  | INSERT 성공 |
+| 400  | INSERT 실패 |
+| 401  |  권한 없음  |
 
 ### 4-3. PATCH
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  PATCH  | /label | label 를 수정합니다. |
+| Method | URL    | descripe             |
+| :----: | ------ | :------------------- |
+| PATCH  | /label | label 를 수정합니다. |
 
 **Request**
+
 ```json=
 {
     id: "[label_id]",
@@ -436,44 +441,44 @@ HTTP status code를 보내줍니다.
     color: "[color]
 }
 ```
+
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
+| Code | Description |
+| :--: | :---------: |
 | 200  | UPDATE 성공 |
 | 400  | UPDATE 실패 |
-| 401  |     권한 없음      |
+| 401  |  권한 없음  |
 
 ### 4-4. DELETE
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  DELETE  | /label | label를 삭제합니다. |
+| Method | URL    | descripe            |
+| :----: | ------ | :------------------ |
+| DELETE | /label | label를 삭제합니다. |
 
 **Request**
+
 ```json=
 {
-    id: "[labelId]"
+    id: "[label_id]"
 }
 ```
 
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
+| Code | Description |
+| :--: | :---------: |
 | 200  | DELETE 성공 |
 | 400  | DELETE 실패 |
-| 401  |     권한 없음      |
+| 401  |  권한 없음  |
 
 ---
 
@@ -483,45 +488,32 @@ HTTP status code를 보내줍니다.
 
 
 ### 5-1. GET
-| Method | URL        | descripe                      |
-|:------:| ---------- |:----------------------------- |
-|  GET   | /issue     | Issue 전부 불러옵니다.        |
+
+| Method | URL    | descripe               |
+| :----: | ------ | :--------------------- |
+|  GET   | /issue | Issue 전부 불러옵니다. |
 
 
 **Response**
+
 ```json=
 {
     issue: [
         {
             id : "[id]",
-            mailestoneID : "[mailestoneID]",
+            mailestone_id : "[mailestoneID]",
             title:"[issue title]",
             body:"[issue body]",
             author:"[issue author]",
-            state:"[open/close]",
-            createdAt:"[date]",
-            closedAt:"[date]",
-            labels: {[
-                {
-                    id : "[id]",
-                    name : "[label name]",
-                    description : "[label description]",
-                    color : "[label color #000000]",
-                    createdAt : "[date]"
-                },
-                ...
-            ]},
-            assignee: {
-                user : [{
-                    id : "[id]",
-                    image:"[URL]"
-                },
-                ...
-                
-                ],
-                ...
-            
-            },
+            state:"[open(1)/close(0)]",
+            created_at:"[date]",
+            closed_at:"[date]",
+            labels: [
+            	...[label]
+            ],
+            assignee: [
+            	...[assignee]
+            ]
             
         },
         ...
@@ -531,42 +523,44 @@ HTTP status code를 보내줍니다.
 
 모든 issue 를 보여줍니다.
 
-| Code |             Description             |
-|:----:|:-----------------------------------:|
+| Code |             Description              |
+| :--: | :----------------------------------: |
 | 200  | db에서 issue목록을 성공적으로 읽어옴 |
-| 400  |      잘못된 클라이언트의 요청       |
-| 500  |        서버의 알수없는 오류         |
+| 400  |       잘못된 클라이언트의 요청       |
+| 500  |         서버의 알수없는 오류         |
 
 ---
+
 ### 5-2.POST
 
 | Method | URL    | descripe             |
-|:------:| ------ |:-------------------- |
+| :----: | ------ | :------------------- |
 |  POST  | /issue | Issue 를 추가합니다. |
 
 
 **Request**
+
 ```json=
 {
     issue: 
         {
-            mailestoneID : "[mailestoneID]",
+            mailestone_id : "[mailestone_id]",
             title:"[issue title]",
             body:"[issue body]",
             author:"[issue author]",
         }
 }
 ```
+
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
 
 | Code |             Description             |
-|:----:|:-----------------------------------:|
+| :--: | :---------------------------------: |
 | 200  | db에서 라벨목록을 성공적으로 추가함 |
 | 400  |      잘못된 클라이언트의 요청       |
 | 500  |        서버의 알수없는 오류         |
@@ -574,33 +568,35 @@ HTTP status code를 보내줍니다.
 ---
 
 ### 5-3.PATCH
+
 | Method | URL    | descripe             |
-|:------:| ------ |:-------------------- |
+| :----: | ------ | :------------------- |
 | PATCH  | /issue | Issue 를 수정합니다. |
 
 
 **Request**
+
 ```json=
 {
     issue: 
         {
-            mailestoneID : "[mailestoneID]",
+            mailestone_id : "[mailestone_id]",
             title:"[issue title]",
             body:"[issue body]",
             author:"[issue author]",
         }
 }
 ```
+
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
 
 | Code |             Description             |
-|:----:|:-----------------------------------:|
+| :--: | :---------------------------------: |
 | 200  | db에서 라벨목록을 성공적으로 수정함 |
 | 400  |      잘못된 클라이언트의 요청       |
 | 500  |        서버의 알수없는 오류         |
@@ -608,23 +604,23 @@ HTTP status code를 보내줍니다.
 ---
 
 ### 5-4. statechange
-| Method | URL                    | descripe                               |
-|:------:| ---------------------- |:-------------------------------------- |
-|  GET   | /issue/statechange/:id | 해당 id 에 issue 를 오픈/클로즈합니다. |
+
+| Method | URL                     | descripe                                     |
+| :----: | ----------------------- | :------------------------------------------- |
+| PATCH  | /issue/:id/state/:state | 해당 id 에 issue 를 오픈(1)/클로즈(0)합니다. |
 
 **Response**
+
 ```json=
-{
-    state : "[HTTP STATUS CODE]"
-}
+[HTTP STATUS CODE]
 ```
 
 
-| Code |                            Description                            |
-|:----:|:-----------------------------------------------------------------:|
+| Code |                         Description                          |
+| :--: | :----------------------------------------------------------: |
 | 200  | Issue 에 상태를 Open 에서 close, close 에서 Open 으로 변경합니다. |
-| 400  |                     잘못된 클라이언트의 요청                      |
-| 500  |                       서버의 알수없는 오류                        |
+| 400  |                   잘못된 클라이언트의 요청                   |
+| 500  |                     서버의 알수없는 오류                     |
 
 ---
 
@@ -632,19 +628,21 @@ HTTP status code를 보내줍니다.
 
 ### 6-1. Get
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  GET  | /event | event 목록을 불러옵니다. |
+| Method | URL    | descripe                 |
+| :----: | ------ | :----------------------- |
+|  GET   | /event | event 목록을 불러옵니다. |
 
 **Response**
+
 ```json=
 {
     events: [
         {
             id : "[id]",
-            actor : "[user name]",
+            issue_id : "[issue_id]"
+            user_id : "[user name]",
             log : "[log string]",
-            createdAt : "[date]"
+            created_at : "[date]"
         },
         ...
     ]
@@ -653,13 +651,11 @@ HTTP status code를 보내줍니다.
 
 eventlist를 json 으로 보내줍니다. 
 
-| Code |             Description             |
-|:----:|:-----------------------------------:|
+| Code |              Description               |
+| :--: | :------------------------------------: |
 | 200  | db에서 이벤트 목록을 성공적으로 읽어옴 |
-| 400  |      잘못된 클라이언트의 요청       |
-| 500  |        서버의 알수없는 오류         |
-
-
+| 400  |        잘못된 클라이언트의 요청        |
+| 500  |          서버의 알수없는 오류          |
 
 
 
@@ -669,100 +665,102 @@ eventlist를 json 으로 보내줍니다.
 
 ### 7-1. Get
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  GET  | /comments/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
+| Method | URL                | descripe                                |
+| :----: | ------------------ | :-------------------------------------- |
+|  GET   | /comments/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
 
 **Response**
+
 ```json=
 {
     comments:[
         {
             id:"[comment_id]",
-            issueID : "[issue_id]",
-            userID : "[user_id]",
-            userName : "[user_name]",
+            issue_id : "[issue_id]",
+            user_id : "[user_id]",     
             body : "[comment_content]",
-            createdAt: "[date]"
+            //emoji : "[선택사항]",
+            created_at: "[date]"
         }
         ...
     ]
 }
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
+| Code |     Description     |
+| :--: | :-----------------: |
 | 200  | comment SELECT 성공 |
 | 400  | comment SELECT 실패 |
-| 401  |     권한 없음      |
+| 401  |      권한 없음      |
 
 ### 7-2. POST
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
+| Method | URL      | descripe              |
+| :----: | -------- | :-------------------- |
 |  POST  | /comment | comment를 추가합니다. |
 
-
 **Request**
+
 ```json=
 {
-    issueID : "[issueID]",
-    userID : "[userID]",
-    userName : "[userName]",
+    issue_id : "[issue_id]",
+    user_id : "[user_id]",
+    user_name : "[user_name]",
     body : "[commentContent]",
-    createdAt : "[date]"
-}
-```
-**Response**
-```json=
-{
-    state : "[HTTP STATUS CODE]"
+    created_at : "[date]"
 }
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
+**Response**
+
+```json=
+[HTTP STATUS CODE]
+```
+
+| Code |     Description     |
+| :--: | :-----------------: |
 | 200  | Comment INSERT 성공 |
 | 400  | Comment INSERT 실패 |
-| 401  |     권한 없음      |
+| 401  |      권한 없음      |
 
 ### 7-3. PATCH
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  PATCH  | /comment | comment 를 수정합니다. |
+| Method | URL      | descripe               |
+| :----: | -------- | :--------------------- |
+| PATCH  | /comment | comment 를 수정합니다. |
 
 **Request**
+
 ```json=
 {
     id: "[commentId]",
-    issueID : "[issueID]",
-    userID : "[userID]",
+    issue_id : "[issue_id]",
+    user_id : "[user_id]",
     userName : "[userName]",
-    body : "[commentContent]",
-    createdAt : "[date]"
-}
-```
-**Response**
-```json=
-{
-    state : "[HTTP STATUS CODE]"
+    body : "[commentContent]"
 }
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
+**Response**
+
+```json=
+[HTTP STATUS CODE]
+```
+
+| Code |     Description     |
+| :--: | :-----------------: |
 | 200  | comment UPDATE 성공 |
 | 400  | comment UPDATE 실패 |
-| 401  |     권한 없음      |
+| 401  |      권한 없음      |
 
 ### 7-4. DELETE
 
-| Method | URL    | descripe                    |
-|:------:| ------ |:--------------------------- |
-|  DELETE  | /comment | comment를 삭제합니다. |
+| Method | URL      | descripe              |
+| :----: | -------- | :-------------------- |
+| DELETE | /comment | comment를 삭제합니다. |
 
 **Request**
+
 ```json=
 {
     id: "[commentId]"
@@ -770,16 +768,67 @@ eventlist를 json 으로 보내줍니다.
 ```
 
 **Response**
+
+```json=
+[HTTP STATUS CODE]
+```
+
+| Code |     Description     |
+| :--: | :-----------------: |
+| 200  | comment DELETE 성공 |
+| 400  | comment DELETE 실패 |
+| 401  |      권한 없음      |
+
+---
+
+## 8. Assignee
+
+### 8-1. GET
+
+| Method | URL                | descripe                            |
+| :----: | ------------------ | :---------------------------------- |
+|  GET   | /assignee/:issueid | 해당 issue의 assignee를 받아옵니다. |
+
+**Response**
+
 ```json=
 {
-    state : "[HTTP STATUS CODE]"
+    issue_id : "[issue_id]",
+    assginees : [
+    	{ 
+    		[user_id] , 
+    		[img] 
+    	},
+    	...
+    ]
 }
 ```
 
-| Code |    Description     |
-|:----:|:------------------:|
-| 200  | comment DELETE 성공 |
-| 400  | comment DELETE 실패 |
-| 401  |     권한 없음      |
+### 8-2. PATCH
 
----
+| Method | URL                | descripe                            |
+| :----: | ------------------ | :---------------------------------- |
+| PATCH  | /assignee/:issueid | 해당 issue의 assginee를 수정합니다. |
+
+**Request**
+
+```json=
+{
+    assignees : [
+    	user_id : "[user_id]",
+    	...
+    ]
+}
+```
+
+**Response**
+
+```json=
+[HTTP STATUS CODE]
+```
+
+| Code |     Description     |
+| :--: | :-----------------: |
+| 200  | ASSIGNEE PATCH 성공 |
+| 400  | ASSIGNEE PATCH실패  |
+| 401  |      권한 없음      |
