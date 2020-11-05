@@ -37,7 +37,8 @@
 
 ```json=
 {
-    state:"sucess"
+    state:"sucess",
+    jwt:[json web token]
 }
 ```
 
@@ -100,7 +101,7 @@
 
 ```json=
 {
-    state:"sucess",
+    state:"sucess"
 }
 ```
 
@@ -125,7 +126,8 @@ github 로그인으로 다이렉트 합니다.
 
 ```json=
 {
-    state:"sucess"
+    state:"sucess",
+    jwt:[json web token]
     // 실패시 fail 로 나옵니다.
 }
 ```
