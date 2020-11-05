@@ -41,6 +41,7 @@ CREATE TABLE MILESTONE(
     name varchar(20) UNIQUE NOT NULL,
     description varchar(255),
     due_date date,
+    state tinyint(1) NOT NULL,
     created_at date
 );
 ```
