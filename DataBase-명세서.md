@@ -17,6 +17,7 @@ CREATE TABLE USER(
     login_id varchar(20) UNIQUE NOT NULL,
     password varchar(255) NOT NULL,
     img varchar(255) NOT NULL,
+    type tinyint(1) NOT NULL,
     created_at DATE NOT NULL
 );
 ```
