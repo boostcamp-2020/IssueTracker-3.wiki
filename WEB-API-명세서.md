@@ -1,6 +1,6 @@
 # API 명세서
 
-### ⚠ Database와 맞추기 위해서 모든 값은 camel case가 아닌 sneak case를 사용합니다.⚠ 
+### ⚠ Database와 맞추기 위해서 모든 값은 camel case가 아닌 snake case를 사용합니다.⚠ 
 
 1. [Authentification](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#1-authentification)
 2. [Milestone](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C#2-milestone)
