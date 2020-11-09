@@ -1,5 +1,3 @@
-
-
 # API 명세서
 
 ### ⚠ Database와 맞추기 위해서 모든 값은 camel case가 아닌 sneak case를 사용합니다.⚠ 
@@ -38,7 +36,8 @@
 ```json=
 {
     state:"sucess",
-    jwt:[json web token]
+    jwt:[json web token],
+    id : [user_id_index]
 }
 ```
 
@@ -203,7 +202,9 @@ github 로그인으로 다이렉트 합니다.
 **Response**
 
 ```json=
-[HTTP STATUS CODE]
+{
+	[insert_id]
+}
 ```
 
 | Code |    Description     |
@@ -386,7 +387,9 @@ HTTP status code를 보내줍니다.
 **Response**
 
 ```json=
-[HTTP STATUS CODE]
+{
+	[insert_id]
+}
 ```
 
 | Code | Description |
@@ -483,8 +486,11 @@ HTTP status code를 보내줍니다.
             ],
             assignee: [
             	...[assignee]
+            ],
+            comment: [
+            	...[comment],
+            	count : [count of comments]
             ]
-            
         },
         ...
     ]
@@ -492,6 +498,65 @@ HTTP status code를 보내줍니다.
 ```
 
 모든 issue 를 보여줍니다.
+
+| Code |             Description              |
+| :--: | :----------------------------------: |
+| 200  | db에서 issue목록을 성공적으로 읽어옴 |
+| 400  |       잘못된 클라이언트의 요청       |
+| 500  |         서버의 알수없는 오류         |
+
+---
+
+### 5-1-1. GET(Filter)
+
+| Method | URL           | descripe                     |
+| :----: | ------------- | :--------------------------- |
+|  GET   | /issue/filter | 필터링된 issue를 불러옵니다. |
+
+**Request**
+
+```json=
+{
+	// 필요한 속성만 보내시면 됩니다.
+    state : [state],
+    author : [user_id],
+    assignee : [user_id],
+    comment : [user_id]
+}
+```
+
+**Response**
+
+```json=
+{
+	// 필터된 issue
+    issue: [
+        {
+            id : "[id]",
+            mailestone_id : "[mailestoneID]",
+            title:"[issue title]",
+            body:"[issue body]",
+            author:"[issue author]",
+            state:"[open(1)/close(0)]",
+            created_at:"[date]",
+            closed_at:"[date]",
+            labels: [
+            	...[label]
+            ],
+            assignee: [
+            	...[assignee]
+            ],
+            comment: [
+            	...[comment],
+            	count : [count of comments]
+            ]
+        },
+        ...
+    ]
+}
+```
+
+필터링된 issue 를 보여줍니다.
 
 | Code |             Description              |
 | :--: | :----------------------------------: |
@@ -522,7 +587,9 @@ HTTP status code를 보내줍니다.
 **Response**
 
 ```json=
-[HTTP STATUS CODE]
+{
+	[insert_id]
+}
 ```
 
 
@@ -652,8 +719,8 @@ eventlist를 json 으로 보내줍니다.
 
 ### 7-1. Get
 
-| Method | URL                | descripe                                |
-| :----: | ------------------ | :-------------------------------------- |
+| Method | URL               | descripe                                |
+| :----: | ----------------- | :-------------------------------------- |
 |  GET   | /comment/:issueid | 해당 issue의 전체 comment를 가져옵니다. |
 
 **Response**
@@ -694,7 +761,9 @@ eventlist를 json 으로 보내줍니다.
 **Response**
 
 ```json=
-[HTTP STATUS CODE]
+{
+	[insert_id]
+}
 ```
 
 | Code |     Description     |
@@ -810,4 +879,3 @@ eventlist를 json 으로 보내줍니다.
 | 200  | ASSIGNEE PATCH 성공 |
 | 400  | ASSIGNEE PATCH실패  |
 | 401  |      권한 없음      |
-
