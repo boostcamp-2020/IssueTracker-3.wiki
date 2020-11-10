@@ -165,7 +165,27 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
     // 실패시 fail 로 나옵니다.
 }
 ```
+---
+### 1-5. get All User
 
+| Method | URL         | descripe                                    |
+|:------:| ----------- |:------------------------------------------- |
+|  GET  | /auth/alluser  | 모든 사용자정보를 불러옵니다. |
+
+
+**Response**
+```json=
+[
+    {
+        "id": [number],
+        "login_id": [userName],
+        "password": "[password]",
+        "img": "[img]",
+        "created_at": "[createTime]",
+        "type": [number]
+    }
+]
+```
 ---
 
 ## 2. MileStone
