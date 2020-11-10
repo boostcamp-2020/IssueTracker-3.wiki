@@ -138,6 +138,32 @@ github 로그인으로 다이렉트 합니다.
 | 400  | 로그인 실패 |
 
 
+---
+
+### 1-5. Apple Login
+
+| Method | URL         | descripe                                    |
+|:------:| ----------- |:------------------------------------------- |
+|  POST  | /auth/apple  | apple 를 이용한 로그인을 합니다. |
+
+github 로그인으로 다이렉트 합니다.
+apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
+
+**Request**
+```json=
+{
+    수정요함
+
+}
+```
+
+**Response**
+```json=
+{
+    state:"sucess",
+    jwt:"[jwt Token]"
+    // 실패시 fail 로 나옵니다.
+}
 
 
 ---
