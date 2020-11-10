@@ -166,7 +166,7 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
 }
 ```
 ---
-### 1-5. get All User
+### 1-6. get All User
 
 | Method | URL         | descripe                                    |
 |:------:| ----------- |:------------------------------------------- |
