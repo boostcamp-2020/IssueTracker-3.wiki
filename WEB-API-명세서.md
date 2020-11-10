@@ -164,7 +164,7 @@ apple 에서 받은 accesstoken 과 jwt 를 보내주시면 됩니다.
     jwt:"[jwt Token]"
     // 실패시 fail 로 나옵니다.
 }
-
+```
 
 ---
 
