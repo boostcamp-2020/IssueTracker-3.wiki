@@ -109,7 +109,6 @@
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday11%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">11-09-20 day11 회의록</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday12%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">11-10-20 day12 회의록</a> </li>
-
     </ul>
   </div>
 </details>
