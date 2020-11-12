@@ -7,7 +7,9 @@
 ## 1.전날 진행사항
 
 ### WEB
--
+- auth 마무리하려고 노력함
+- milestone list, close, delete (BE, FE)
+- 이슈 목록 필터링 및 체크박스 구현
 
 ### iOS
 - 모든 네트워크 연결
