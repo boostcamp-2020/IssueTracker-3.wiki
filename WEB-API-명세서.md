@@ -557,19 +557,8 @@ HTTP status code를 보내줍니다.
 
 | Method | URL           | descripe                     |
 | :----: | ------------- | :--------------------------- |
-|  GET   | /issue/filter | 필터링된 issue를 불러옵니다. |
+|  GET   | /filter/state/:state/author/:author/assignee/:assignee/comment/:comment | 필터링된 issue를 불러옵니다. |
 
-**Request**
-
-```json=
-{
-	// 필요한 속성만 보내시면 됩니다.
-    state : [state],
-    author : [user_id],
-    assignee : [user_id],
-    comment : [user_id]
-}
-```
 
 **Response**
 
