@@ -1,5 +1,6 @@
 ### IssueTracker Group 3
 [개요](https://github.com/boostcamp-2020/IssueTracker-3/wiki)
+
   ### 기획서 
 <details>
   <summary>🍎 iOS</summary>
@@ -19,6 +20,7 @@
     </div>
 </details>
       
+----
 
 ### 📃Documents
 - [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/DataBase-%EB%AA%85%EC%84%B8%EC%84%9C)
@@ -35,6 +37,8 @@
   </div>
 </details>
 
+----
+
 ### 🤙이것만은 지켜요🤝
 [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Ground-Rules)  
 [Branch Strategy](https://github.com/boostcamp-2020/IssueTracker-3/wiki/branch-strategy)  
@@ -48,6 +52,8 @@
     </ul>
   </div>
 </details>
+
+----
 
 ### 데일리 스크럼
 <details>
@@ -85,6 +91,8 @@
   </div>
 </details>
 
+----
+
 ### 데일리 회의록
 <details>
   <summary><b>Week 1</b></summary>
@@ -115,3 +123,8 @@
     </ul>
   </div>
 </details>
+
+----
+
+### TroubleShooting
+ - <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday11%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">iOS</a> </li>     
