@@ -1,6 +1,8 @@
 ### IssueTracker Group 3
 [개요](https://github.com/boostcamp-2020/IssueTracker-3/wiki)
 
+----
+
   ### 기획서 
 <details>
   <summary>🍎 iOS</summary>
@@ -27,6 +29,9 @@
 - [Lint Tools]()
 - [API 명세서](https://github.com/boostcamp-2020/IssueTracker-3/wiki/WEB-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Actions](https://github.com/boostcamp-2020/IssueTracker-3/wiki/Github-Actions-%ED%99%9C%EC%9A%A9)
+
+----
+
 <details>
   <summary>기술 스택</summary>
   <div markdown="1">
