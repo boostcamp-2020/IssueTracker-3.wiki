@@ -37,9 +37,3 @@
 
 ### 8조
  - UISearchController의 Scope Button을 사용할 수 있다. (navigation bar에 붙음)
-
-## 질의응답
-### 3조
-
-
-### 8조
