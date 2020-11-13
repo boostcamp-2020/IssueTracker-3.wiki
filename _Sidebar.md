@@ -132,4 +132,4 @@
 ----
 
 ### TroubleShooting
- - <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday11%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">iOS</a> </li>     
+ - <a href="https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5BiOS%5D-TroubleShooting">iOS</a> </li>     
