@@ -4,9 +4,9 @@
 
 ## 세부 사항
 
-### Property Naming
+### Property
 
-### Function Naming
+### Function
 - Action Function
    - Button : `(Button이름)ButtonTouched`
 - Closure
